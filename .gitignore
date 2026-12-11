@@ -1,0 +1,34 @@
+# Git reads the patterns below to decide which local files to leave out.
+# Comments explain the rules; they do not change the patterns.
+# Python environments and generated caches
+# Local Python environments are machine-specific; do not put them in Git.
+.venv/
+venv/
+# Python makes these cache files automatically; our .py files are the source code.
+__pycache__/
+*.py[cod]
+# If a test tool is used later, its temporary cache can also stay local.
+.pytest_cache/
+
+# Local credentials and configuration
+# Keep local secrets and settings out of the repository.
+.env
+.env.*
+# A safe example settings file may be included; ! means do not ignore it.
+!.env.example
+
+# Operating-system files
+# Windows/macOS can create these housekeeping files; they are not project data.
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.browser-cache/
+
+outputs/*.sqlite
+
+outputs/*.sqlite-*
+
+# Submission archives are generated outside the tracked source set.
+submission/
+

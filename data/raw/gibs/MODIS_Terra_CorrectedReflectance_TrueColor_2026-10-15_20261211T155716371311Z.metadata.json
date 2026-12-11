@@ -1,0 +1,40 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "gibs",
+  "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=77.6662%2C29.0878%2C77.7662%2C29.1878&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-15",
+  "requested_at_utc": "2026-12-11T15:57:16.374005+00:00",
+  "context": {
+    "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
+    "requested_date": "2026-10-15",
+    "bbox": [
+      77.6662,
+      29.0878,
+      77.7662,
+      29.1878
+    ],
+    "bbox_order": "west,south,east,north (WMS 1.1.1 EPSG:4326)",
+    "coordinate_scope": "Window around assignment village reference point; not parcel geometry",
+    "image_kind": "Rendered GIBS browse imagery, not a scientific measurement raster",
+    "pixel_dimensions_are_not_native_sensor_resolution": true,
+    "ndvi_scalar": null,
+    "advertised_time_dimension": [
+      {
+        "name": "time",
+        "units": "ISO8601",
+        "default": "2026-12-02",
+        "nearestValue": "0",
+        "values": "2000-02-24/2000-04-25/P1D,2000-04-28/2000-08-06/P1D,2000-08-18/2001-06-15/P1D,2001-07-03/2002-03-19/P1D,2002-03-28/2003-12-16/P1D,2003-12-24/2008-12-20/P1D,2008-12-23/2016-02-18/P1D,2016-02-27/2022-10-10/P1D,2022-10-23/2026-12-02/P1D"
+      }
+    ]
+  },
+  "request_method": "GET",
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "image/png",
+  "final_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=77.6662%2C29.0878%2C77.7662%2C29.1878&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-15",
+  "response_date": "Fri, 11 Dec 2026 15:57:17 GMT",
+  "retrieved_at_utc": "2026-12-11T15:57:17.332138+00:00",
+  "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-15_20261211T155716371311Z.png",
+  "bytes": 8692,
+  "sha256": "a9228224c4ee8f736b6a18d6f85d9540bf6df63d7cde551b81a4af647a1ee519"
+}

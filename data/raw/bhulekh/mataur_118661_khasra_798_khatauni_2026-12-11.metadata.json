@@ -1,0 +1,26 @@
+{
+  "source": "UP Bhulekh",
+  "source_url": "https://upbhulekh.gov.in/#/udran_khatauni",
+  "portal_home": "https://upbhulekh.gov.in/",
+  "acquisition_method": "Official public portal UI: Bhulekh services > view Khatauni > Meerut > Sardhana > Mataur 118661 > current Khatauni > keypad 798 > search > select result > view extract > Download PDF",
+  "saved_at_utc": "2026-12-11T15:47:14.7385485+00:00",
+  "downloaded_at_utc": "2026-12-11T15:46:26.6362579Z",
+  "record_display_timestamp": "11/December/2026 09:13:35 PM",
+  "record_display_timezone": "Not explicitly labeled by portal",
+  "file": "data/raw/bhulekh/mataur_118661_khasra_798_khatauni_2026-12-11.pdf",
+  "sha256": "143c7e0150b5bb8682c12016debd267bdff1596cec339a07998058f5c9b43089",
+  "village_code": "118661",
+  "khasra_no": "798",
+  "khata_no": "00155",
+  "gata_unique_code": "1186610798000012",
+  "language": "Hindi",
+  "record_kind": "Uncertified informational Khatauni extract",
+  "notes": [
+    "Original downloaded bytes copied without modification.",
+    "The detailed page URL depends on the portal session; repeat the documented selection steps.",
+    "PDF is image-based; text extraction returned no text on its first page.",
+    "The portal displays current holders separately from historical mutation and previous-order entries.",
+    "No legal determination of title is made."
+  ],
+  "metadata_kind": "Project-created acquisition metadata, not an original API response"
+}

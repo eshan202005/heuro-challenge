@@ -1,0 +1,107 @@
+SQLITE RUN
+[1/5] 20 original source responses verified
+{
+  "tables": {
+    "sources": 22,
+    "states": 1,
+    "districts": 1,
+    "tehsils": 1,
+    "villages": 1,
+    "locations": 2,
+    "parcels": 1,
+    "owners": 16,
+    "ownership": 16,
+    "infrastructure": 340,
+    "climate_observations": 31,
+    "satellite_images": 3,
+    "provenance": 5008
+  },
+  "parcel_id": "P_118661_798",
+  "estimated_reference_point": {
+    "longitude": 77.7112264353837,
+    "latitude": 29.139573302005495,
+    "basis": "official plot envelope midpoint; not surveyed centroid"
+  },
+  "exact_polygon": null,
+  "raw_files_modified": false
+}
+[2/5] Clean canonical tables and field provenance written
+Loaded sqlite: {'sources': 22, 'states': 1, 'districts': 1, 'tehsils': 1, 'villages': 1, 'locations': 2, 'parcels': 1, 'owners': 16, 'ownership': 16, 'infrastructure': 340, 'climate_observations': 31, 'satellite_images': 3, 'provenance': 5008}
+[3/5] Loaded sqlite with constraints and no duplicate records
+Graph from sqlite: 412 nodes, 810 edges, 11230 RDF triples
+[4/5] Ontology and actual database graph exported
+Generated six database answers: 16 holders, 31 climate days, 810 graph edges
+[5/5] All six question outputs generated from queries
+Finished successfully in 0.836 seconds. See outputs/answers.md.
+
+POSTGRES RUN
+[1/5] 20 original source responses verified
+{
+  "tables": {
+    "sources": 22,
+    "states": 1,
+    "districts": 1,
+    "tehsils": 1,
+    "villages": 1,
+    "locations": 2,
+    "parcels": 1,
+    "owners": 16,
+    "ownership": 16,
+    "infrastructure": 340,
+    "climate_observations": 31,
+    "satellite_images": 3,
+    "provenance": 5008
+  },
+  "parcel_id": "P_118661_798",
+  "estimated_reference_point": {
+    "longitude": 77.7112264353837,
+    "latitude": 29.139573302005495,
+    "basis": "official plot envelope midpoint; not surveyed centroid"
+  },
+  "exact_polygon": null,
+  "raw_files_modified": false
+}
+[2/5] Clean canonical tables and field provenance written
+Loaded postgres: {'sources': 22, 'states': 1, 'districts': 1, 'tehsils': 1, 'villages': 1, 'locations': 2, 'parcels': 1, 'owners': 16, 'ownership': 16, 'infrastructure': 340, 'climate_observations': 31, 'satellite_images': 3, 'provenance': 5008}
+[3/5] Loaded postgres with constraints and no duplicate records
+Graph from postgres: 412 nodes, 810 edges, 11230 RDF triples
+[4/5] Ontology and actual database graph exported
+Generated six database answers: 16 holders, 31 climate days, 810 graph edges
+[5/5] All six question outputs generated from queries
+Finished successfully in 1.447 seconds. See outputs/answers.md.
+
+POSTGRES RUN
+[1/5] 20 original source responses verified
+{
+  "tables": {
+    "sources": 22,
+    "states": 1,
+    "districts": 1,
+    "tehsils": 1,
+    "villages": 1,
+    "locations": 2,
+    "parcels": 1,
+    "owners": 16,
+    "ownership": 16,
+    "infrastructure": 340,
+    "climate_observations": 31,
+    "satellite_images": 3,
+    "provenance": 5008
+  },
+  "parcel_id": "P_118661_798",
+  "estimated_reference_point": {
+    "longitude": 77.7112264353837,
+    "latitude": 29.139573302005495,
+    "basis": "official plot envelope midpoint; not surveyed centroid"
+  },
+  "exact_polygon": null,
+  "raw_files_modified": false
+}
+[2/5] Clean canonical tables and field provenance written
+Loaded postgres: {'sources': 22, 'states': 1, 'districts': 1, 'tehsils': 1, 'villages': 1, 'locations': 2, 'parcels': 1, 'owners': 16, 'ownership': 16, 'infrastructure': 340, 'climate_observations': 31, 'satellite_images': 3, 'provenance': 5008}
+[3/5] Loaded postgres with constraints and no duplicate records
+Graph from postgres: 412 nodes, 810 edges, 11230 RDF triples
+[4/5] Ontology and actual database graph exported
+Generated six database answers: 16 holders, 31 climate days, 810 graph edges
+[5/5] All six question outputs generated from queries
+Finished successfully in 1.306 seconds. See outputs/answers.md.

@@ -1,0 +1,22 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "bhunaksha",
+  "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/api/plots?gisCode=13800732118661&plotNo=798&type=D",
+  "requested_at_utc": "2026-12-11T15:57:40.666674+00:00",
+  "context": {
+    "giscode": "13800732118661",
+    "plot_no": "798",
+    "endpoint_discovery": "Official public homepage -> main-ZO5QKLE3.js -> public map service methods",
+    "purpose": "Collect parcel evidence and retry the earlier frontend report with actual plot 798 instead of undefined"
+  },
+  "request_method": "GET",
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "application/json",
+  "final_url": "https://upbhunaksha.gov.in/bhunakshaserver/api/plots?gisCode=13800732118661&plotNo=798&type=D",
+  "response_date": "Fri, 11 Dec 2026 15:57:40 GMT",
+  "retrieved_at_utc": "2026-12-11T15:57:41.305123+00:00",
+  "file": "data/raw/bhunaksha/parcel_798_map_report_20261211T155740662191Z.json",
+  "bytes": 15627,
+  "sha256": "a105164c419f6f522cd80f1db00c8118ac446020048bf1caa9b3ef96549cf864"
+}

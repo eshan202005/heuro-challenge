@@ -1,0 +1,19 @@
+test_all_original_source_fingerprints_match (test_pipeline.LoadedEvidence.test_all_original_source_fingerprints_match) ... ok
+test_database_and_graph_have_expected_links (test_pipeline.LoadedEvidence.test_database_and_graph_have_expected_links) ... ok
+test_every_canonical_field_has_provenance (test_pipeline.LoadedEvidence.test_every_canonical_field_has_provenance) ... ok
+test_postgis_independently_recomputes_projected_distances (test_pipeline.LoadedEvidence.test_postgis_independently_recomputes_projected_distances) ... ok
+test_reference_images_cover_the_estimated_point (test_pipeline.LoadedEvidence.test_reference_images_cover_the_estimated_point) ... ok
+test_shares_total_one_and_parcel_area (test_pipeline.LoadedEvidence.test_shares_total_one_and_parcel_area) ... ok
+test_turtle_graph_parses_and_has_current_ownership (test_pipeline.LoadedEvidence.test_turtle_graph_parses_and_has_current_ownership) ... ok
+test_unknown_polygon_and_ndvi_are_not_fabricated (test_pipeline.LoadedEvidence.test_unknown_polygon_and_ndvi_are_not_fabricated) ... ok
+test_hectares_and_square_metres_agree (test_pipeline.NormalizationRules.test_hectares_and_square_metres_agree) ... ok
+test_highway_reference_formatting (test_pipeline.NormalizationRules.test_highway_reference_formatting) ... ok
+test_historical_orders_are_not_current_holders (test_pipeline.NormalizationRules.test_historical_orders_are_not_current_holders) ... ok
+test_identifiers_keep_zeros_subdivisions_and_hindi_digits (test_pipeline.NormalizationRules.test_identifiers_keep_zeros_subdivisions_and_hindi_digits) ... ok
+test_missing_and_real_zero_stay_different (test_pipeline.NormalizationRules.test_missing_and_real_zero_stay_different) ... ok
+test_undocumented_bigha_is_not_guessed (test_pipeline.NormalizationRules.test_undocumented_bigha_is_not_guessed) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.585s
+
+OK

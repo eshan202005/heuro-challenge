@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "postgis_repeated_run_identical": true,
+  "canonical_and_graph_snapshots": [
+    {
+      "canonical_sha256": "62a1fcb24ab8ccd7196d9b50bead4815277eedcc1634bf6e811fee3c8a15c2fb",
+      "graph_json_sha256": "7a88f41687b5de14229d04f9e82215ecb3d89d8dc63095382e25eb38c7803264",
+      "counts": {
+        "sources": 22,
+        "states": 1,
+        "districts": 1,
+        "tehsils": 1,
+        "villages": 1,
+        "locations": 2,
+        "parcels": 1,
+        "owners": 16,
+        "ownership": 16,
+        "infrastructure": 340,
+        "climate_observations": 31,
+        "satellite_images": 3,
+        "provenance": 5008
+      },
+      "graph": {
+        "nodes": 412,
+        "edges": 810,
+        "triples": 11230
+      }
+    },
+    {
+      "canonical_sha256": "62a1fcb24ab8ccd7196d9b50bead4815277eedcc1634bf6e811fee3c8a15c2fb",
+      "graph_json_sha256": "7a88f41687b5de14229d04f9e82215ecb3d89d8dc63095382e25eb38c7803264",
+      "counts": {
+        "sources": 22,
+        "states": 1,
+        "districts": 1,
+        "tehsils": 1,
+        "villages": 1,
+        "locations": 2,
+        "parcels": 1,
+        "owners": 16,
+        "ownership": 16,
+        "infrastructure": 340,
+        "climate_observations": 31,
+        "satellite_images": 3,
+        "provenance": 5008
+      },
+      "graph": {
+        "nodes": 412,
+        "edges": 810,
+        "triples": 11230
+      }
+    }
+  ],
+  "sqlite_and_postgis_substantive_answers_equal": true,
+  "sqlite_and_postgis_climate_summary_equal": true,
+  "source_files_modified": false
+}

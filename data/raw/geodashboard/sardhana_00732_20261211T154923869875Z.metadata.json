@@ -1,0 +1,16 @@
+{
+  "source": "UP GeoDashboard",
+  "source_url": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+  "requested_at_utc": "2026-12-11T15:49:23.869875+00:00",
+  "metadata_kind": "Project-created acquisition metadata",
+  "http_status": 200,
+  "final_url": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+  "content_type": "text/html;charset=UTF-8",
+  "retrieved_at_utc": "2026-12-11T15:49:24.984291+00:00",
+  "status": "downloaded",
+  "file": "data/raw/geodashboard/sardhana_00732_20261211T154923869875Z.html",
+  "bytes": 145629,
+  "sha256": "fd47b60d907dc8a333ac5af5193a1828dc5e5cbd19c82fb3637e482fefebe512",
+  "contains_target_code": true,
+  "note": "Code presence alone is not verification; inspect its complete table row."
+}

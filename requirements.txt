@@ -1,0 +1,7 @@
+# Tested versions: these add mapping, PostgreSQL, graph, and diagram tools.
+# Install with the project's virtual environment, not the system Python.
+pyproj==3.8.0
+shapely==2.2.0
+psycopg[binary]==3.3.10
+rdflib==7.6.0
+matplotlib==3.11.2

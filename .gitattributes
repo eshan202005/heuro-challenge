@@ -1,0 +1,2 @@
+# Preserve exact snapshot bytes, including raw-source and transcription fingerprints.
+* -text

@@ -1,0 +1,21 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "bhunaksha",
+  "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/v1/khasramap/plot?bhucode=13800732118661&id=hw9griQZShOIXm1L0veevw",
+  "requested_at_utc": "2026-12-11T15:59:09.907350+00:00",
+  "context": {
+    "giscode": "13800732118661",
+    "plot_no": "798",
+    "plot_id": "hw9griQZShOIXm1L0veevw",
+    "purpose": "Original parcel geometry response"
+  },
+  "request_method": "POST",
+  "request_body_utf8": "{}",
+  "status": "failed",
+  "http_status": 401,
+  "error": "HTTP Error 401: ",
+  "retrieved_at_utc": "2026-12-11T15:59:10.352919+00:00",
+  "file": "data/raw/bhunaksha/parcel_798_geometry_20261211T155909904955Z.error-body",
+  "bytes": 52,
+  "sha256": "682c94f27f666719b2798612fa629eceba4f04ddc0c679f8e03fe80febf2bd90"
+}

@@ -1,0 +1,20 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "nasa_power",
+  "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON",
+  "requested_at_utc": "2026-12-11T15:54:47.281084+00:00",
+  "context": {
+    "latitude": 29.1378,
+    "longitude": 77.7162,
+    "coordinate_scope": "assignment village reference point"
+  },
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "application/json",
+  "final_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON",
+  "response_date": "Fri, 11 Dec 2026 15:54:48 GMT",
+  "retrieved_at_utc": "2026-12-11T15:54:48.322958+00:00",
+  "file": "data/raw/nasa_power/mataur_daily_20261001_20261031_20261211T155447279001Z.json",
+  "bytes": 2212,
+  "sha256": "9a3030769c94eeb1ad1a4695338927383506fb6b65e08b71788762b212d02970"
+}

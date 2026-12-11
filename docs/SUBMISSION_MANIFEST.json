@@ -1,0 +1,737 @@
+{
+  "generated_at_utc": "2026-12-11T18:29:55.594012+00:00",
+  "files": [
+    {
+      "file": ".env.example",
+      "bytes": 214,
+      "sha256": "2a2429a19d5078d126800cf2cccdb9cb33ae3c426cfae8662abce6c20e6a3592"
+    },
+    {
+      "file": ".gitattributes",
+      "bytes": 95,
+      "sha256": "b146118ebaeb7ffe31359f0b3c472be794145762fbe36fdfd762e97c2f4b205e"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 962,
+      "sha256": "9b29f6f6a4760c64801aa54646d36cf5160288a3059f273529b7872178c6284c"
+    },
+    {
+      "file": "compose.yaml",
+      "bytes": 520,
+      "sha256": "c4fd21797f2cf064c15e9918cb6eb18bb3502945537901021b7b8bfb7cb51558"
+    },
+    {
+      "file": "data/manual/FILE_GUIDE.md",
+      "bytes": 921,
+      "sha256": "2b852b33e2024003b21bc3aa6a9bc47b8d0726f3de366307f4af831afdc37652"
+    },
+    {
+      "file": "data/manual/ownership_shares.csv",
+      "bytes": 331,
+      "sha256": "1916f777c2c230d6cef3cd4545c247d69a81faece6ee953d249f16d00be8cf8c"
+    },
+    {
+      "file": "data/processed/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "data/processed/canonical_data.json",
+      "bytes": 2923433,
+      "sha256": "62a1fcb24ab8ccd7196d9b50bead4815277eedcc1634bf6e811fee3c8a15c2fb"
+    },
+    {
+      "file": "data/processed/climate_observations.csv",
+      "bytes": 6501,
+      "sha256": "fe99ae00d513c8119300ca5d5dc54c2ddfb38674c570592c90c513f196e11db5"
+    },
+    {
+      "file": "data/processed/districts.csv",
+      "bytes": 105,
+      "sha256": "6ec72f01bf6e4627bccd423cc9a8328680a879c141d56929956c8d5ff725b159"
+    },
+    {
+      "file": "data/processed/FILE_GUIDE.md",
+      "bytes": 2034,
+      "sha256": "25034c21b7038073d45a9847eeb86e64d024b548ca755698c52c486eb3e40fcc"
+    },
+    {
+      "file": "data/processed/infrastructure.csv",
+      "bytes": 247020,
+      "sha256": "3c3c9a97d7647b01e4406a3a3fe79505fbbc5e3a40e8dd2850798e5327af35c0"
+    },
+    {
+      "file": "data/processed/infrastructure.geojson",
+      "bytes": 638015,
+      "sha256": "b0bff34e77bc355d609719adce6024bd2e601767aa54e857ef9ee07db0bbdbd1"
+    },
+    {
+      "file": "data/processed/locations.csv",
+      "bytes": 352,
+      "sha256": "a2207e5ff3e7121176570c1a1a8ff79693484e583afa89888b55a2efd0246b15"
+    },
+    {
+      "file": "data/processed/owners.csv",
+      "bytes": 3655,
+      "sha256": "ba2106bc071f4d747948f74dfcfb8869bb307ad356cbd3170e796f0c6e274b9a"
+    },
+    {
+      "file": "data/processed/ownership.csv",
+      "bytes": 1352,
+      "sha256": "a2affb2550da98a93f8604da2783bcbe81323131731317ea53fe267638d80410"
+    },
+    {
+      "file": "data/processed/parcels.csv",
+      "bytes": 624,
+      "sha256": "9ff1f9b4eac4e0edef1ad40339d4b67bb2947519388503c330ca76182e05b771"
+    },
+    {
+      "file": "data/processed/provenance.csv",
+      "bytes": 1249720,
+      "sha256": "8c6bf7629e996f6597851d9b998e6921a21a22d9fa1199656b56e2989ce69bbe"
+    },
+    {
+      "file": "data/processed/satellite_images.csv",
+      "bytes": 1460,
+      "sha256": "30f461a91d646dd5d05dbd2c5b1ef205cf95d30339b01c9131ab20b08579dd4a"
+    },
+    {
+      "file": "data/processed/sources.csv",
+      "bytes": 7410,
+      "sha256": "a0e89cebfd764e879fa82f6b3af7d329b2257ee5f4a9d00b9b656a18c0c2105f"
+    },
+    {
+      "file": "data/processed/states.csv",
+      "bytes": 86,
+      "sha256": "a1151b0552b5829145a7fdaf20bf026f65b3beafb4546b245c3089f2a5652107"
+    },
+    {
+      "file": "data/processed/tehsils.csv",
+      "bytes": 114,
+      "sha256": "d341416b51371609d1bbcad9325ddba49e01587931aa3907d92fb6fb660473b8"
+    },
+    {
+      "file": "data/processed/villages.csv",
+      "bytes": 141,
+      "sha256": "1245d57f3f76efa2b03feea5cae46a6570a517ca207366e8d454b8b2c29ebbbe"
+    },
+    {
+      "file": "data/raw/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "data/raw/bhulekh/FILE_GUIDE.md",
+      "bytes": 2444,
+      "sha256": "29b0b91ade86b9f9e8c04c60e788d676d28cdf5c19589d479a381f577bda6b26"
+    },
+    {
+      "file": "data/raw/bhulekh/mataur_118661_khasra_798_khatauni_2026-12-11.metadata.json",
+      "bytes": 1470,
+      "sha256": "d3c130884361a54b5d54fda96a89d0661f0676e2678910be8ad39b903cd9bba2"
+    },
+    {
+      "file": "data/raw/bhulekh/mataur_118661_khasra_798_khatauni_2026-12-11.pdf",
+      "bytes": 2233141,
+      "sha256": "143c7e0150b5bb8682c12016debd267bdff1596cec339a07998058f5c9b43089"
+    },
+    {
+      "file": "data/raw/bhunaksha/FILE_GUIDE.md",
+      "bytes": 15085,
+      "sha256": "e24cddb0dfcf61db6ff1d9a6ece5155e1af34c2e7e43198f002a70b1ec8555cb"
+    },
+    {
+      "file": "data/raw/bhunaksha/mataur_map_reference_20261211T155909904955Z.json",
+      "bytes": 291,
+      "sha256": "3dd1d35a3e5b1324fdc8b9a42cedc0c9c31d1c8467ea51c6cebab2a06bffeff6"
+    },
+    {
+      "file": "data/raw/bhunaksha/mataur_map_reference_20261211T155909904955Z.metadata.json",
+      "bytes": 949,
+      "sha256": "4732aafca9617fde4af383cb24d5b894a2dc83c40c406ff26b184c0dd69e12c4"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_geometry_20261211T155909904955Z.error-body",
+      "bytes": 52,
+      "sha256": "682c94f27f666719b2798612fa629eceba4f04ddc0c679f8e03fe80febf2bd90"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_geometry_20261211T155909904955Z.metadata.json",
+      "bytes": 859,
+      "sha256": "08f54928fa0db5982e87118d0636f453ca61a6bddfccdcf56d2f54af569c66f9"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_geometry_lookup_20261211T155740662191Z.json",
+      "bytes": 147,
+      "sha256": "915875327717de1237fdb7dbed84796351db84f696f62691d71cca673dbbf087"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_geometry_lookup_20261211T155740662191Z.metadata.json",
+      "bytes": 1132,
+      "sha256": "6e0006260eeead5101ffee01d3842edd86dd5afbf15ccd6d771d61173aeff1fc"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_map_report_20261211T155740662191Z.json",
+      "bytes": 15627,
+      "sha256": "a105164c419f6f522cd80f1db00c8118ac446020048bf1caa9b3ef96549cf864"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_map_report_20261211T155740662191Z.metadata.json",
+      "bytes": 1121,
+      "sha256": "db0ffd4b7fa9c7a1130e8b6d40ebcf1eaecdd99ec1012c6ca13a7b89fa4c6225"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_plot_info_20261211T155740662191Z.html",
+      "bytes": 9487,
+      "sha256": "656d552990f90a8095ddb2482cd54004ad2fbfe39bf03d473c217461a15ad1ef"
+    },
+    {
+      "file": "data/raw/bhunaksha/parcel_798_plot_info_20261211T155740662191Z.metadata.json",
+      "bytes": 1148,
+      "sha256": "dc352cfb4e2908340f6690fd9ec2eb30e5d36b7e85637633394db6a581145d34"
+    },
+    {
+      "file": "data/raw/bhunaksha/portal_home_20261211T155514557892Z.html",
+      "bytes": 61851,
+      "sha256": "127fe8e0e83dc3d6a79dca0d1dae5394c38b4bf4f52fc5cb02383119e18a6ac6"
+    },
+    {
+      "file": "data/raw/bhunaksha/portal_home_20261211T155514557892Z.metadata.json",
+      "bytes": 758,
+      "sha256": "d564b2c97bc272a2de1ada567598f40971bbe35737f27a2384924cf8e04eb109"
+    },
+    {
+      "file": "data/raw/bhunaksha/public_portal_client_20261211T155609603930Z.js",
+      "bytes": 3231077,
+      "sha256": "a8be9ad12ba317315d3260101eaceb006db1d6de176f62e186b41fce56de5796"
+    },
+    {
+      "file": "data/raw/bhunaksha/public_portal_client_20261211T155609603930Z.metadata.json",
+      "bytes": 831,
+      "sha256": "ed51106bd94f2af6d2ff2417495cde75e95d1d4a6ce9a0f844e34b06bf67ec2e"
+    },
+    {
+      "file": "data/raw/geodashboard/FILE_GUIDE.md",
+      "bytes": 2279,
+      "sha256": "a80d64e45ae6fe7cbe5e1b9f314a8952890ece123df0c49c79a1c2fc230579ac"
+    },
+    {
+      "file": "data/raw/geodashboard/sardhana_00732_20261211T154923869875Z.html",
+      "bytes": 145629,
+      "sha256": "fd47b60d907dc8a333ac5af5193a1828dc5e5cbd19c82fb3637e482fefebe512"
+    },
+    {
+      "file": "data/raw/geodashboard/sardhana_00732_20261211T154923869875Z.metadata.json",
+      "bytes": 814,
+      "sha256": "5e8c9b0dd998f360b9cfefb8a7c1a078c5e076434d1e55ea73a00b37465d0165"
+    },
+    {
+      "file": "data/raw/gibs/FILE_GUIDE.md",
+      "bytes": 18509,
+      "sha256": "361c2beaa96b1428567eaccf4ef92786b89f5363abdf11ed61d7316779ece50e"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-01_20261211T160037255706Z.metadata.json",
+      "bytes": 1686,
+      "sha256": "fe4932f568fc8f2f9f06c46b3ec5aeb04aac4a0c9d1ee4427c0e56749cd547a0"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-01_20261211T160037255706Z.png",
+      "bytes": 9711,
+      "sha256": "bdb716b02e082feaa67a4e73ed6b45983bf96b6d416980168683469abbcf8ee9"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-15_20261211T155716371311Z.metadata.json",
+      "bytes": 2199,
+      "sha256": "e9c0f510588117214df962b607d6be26ea45b2a8e8a1f176d41348e803ec4461"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-15_20261211T155716371311Z.png",
+      "bytes": 8692,
+      "sha256": "a9228224c4ee8f736b6a18d6f85d9540bf6df63d7cde551b81a4af647a1ee519"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.metadata.json",
+      "bytes": 1058,
+      "sha256": "2f89a33cb4c65a85d76a22c621015830702726ba162f304fa6b78b92660c7878"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml",
+      "bytes": 951,
+      "sha256": "786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.metadata.json",
+      "bytes": 1933,
+      "sha256": "ae1aff26933385fd7e1d404d96a82ce7955ce72514a92abd9783bf61eb844251"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.png",
+      "bytes": 9901,
+      "sha256": "228a026d355b372cec1becd795428fb5e7460ad167b0ad0aa1b8d086bca25b2f"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_legend_20261211T155716371311Z.metadata.json",
+      "bytes": 863,
+      "sha256": "2cbf1c6dfe45f0136d4bb1c15cfdb4e8b0705124b272e546b2cb098bda8aba63"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_legend_20261211T155716371311Z.png",
+      "bytes": 3960,
+      "sha256": "e286f909bb2545e8d1279d2759c81e11bc3bac2b85793f4bc66295797d8685bc"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.metadata.json",
+      "bytes": 974,
+      "sha256": "eeadb353836236931bef86f17c829d3c1b79bf75373f55181015be4a086b507b"
+    },
+    {
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml",
+      "bytes": 951,
+      "sha256": "f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0"
+    },
+    {
+      "file": "data/raw/gibs/NDVI_colormap_v1_3_20261211T160037255706Z.metadata.json",
+      "bytes": 884,
+      "sha256": "4fe93a0af49a1407628d125f86a2e15754c16e54a51b93589bd35ecc19aa740f"
+    },
+    {
+      "file": "data/raw/gibs/NDVI_colormap_v1_3_20261211T160037255706Z.xml",
+      "bytes": 27852,
+      "sha256": "3cf93d3486be812170d41374bc489cc9614c6235e9b36d990e0b648d127eada6"
+    },
+    {
+      "file": "data/raw/gibs/wms_capabilities_20261211T155447279001Z.metadata.json",
+      "bytes": 935,
+      "sha256": "fcd7c982f766af9867715c3726303bdc47d688383b19632e16339b5f632bab6c"
+    },
+    {
+      "file": "data/raw/gibs/wms_capabilities_20261211T155447279001Z.xml",
+      "bytes": 2587401,
+      "sha256": "df6c48eefff0bf06a19124d805a4e594081f7f5929995bea11463f00428f5cf3"
+    },
+    {
+      "file": "data/raw/gibs/wmts_capabilities_20261211T155954049882Z.metadata.json",
+      "bytes": 949,
+      "sha256": "15a8a57114ae4060131552e511b2a435a932c7d322bdbf949b8aa38ddbe47e8b"
+    },
+    {
+      "file": "data/raw/gibs/wmts_capabilities_20261211T155954049882Z.xml",
+      "bytes": 5950678,
+      "sha256": "06be9c2c454fcb99ccf07d4e7a90286204e1f22f05ff9273944559c645c93778"
+    },
+    {
+      "file": "data/raw/nasa_power/FILE_GUIDE.md",
+      "bytes": 3142,
+      "sha256": "a42c59e6bb6538bd868dc4d38158bd3a1a7651d6a439999895fffe820847c133"
+    },
+    {
+      "file": "data/raw/nasa_power/mataur_daily_20261001_20261031_20261211T155447279001Z.json",
+      "bytes": 2212,
+      "sha256": "9a3030769c94eeb1ad1a4695338927383506fb6b65e08b71788762b212d02970"
+    },
+    {
+      "file": "data/raw/nasa_power/mataur_daily_20261001_20261031_20261211T155447279001Z.metadata.json",
+      "bytes": 1118,
+      "sha256": "43f5e43fc7013952417251a679c262d666c580be462fd3c1a0d0803c7f4b92a4"
+    },
+    {
+      "file": "data/raw/osm/FILE_GUIDE.md",
+      "bytes": 2519,
+      "sha256": "01f76e9c4b389fbc65c9ea15ecd087e859cf3f02eed84488dec129e9cb063011"
+    },
+    {
+      "file": "data/raw/osm/mataur_surroundings_20261211T155447279001Z.metadata.json",
+      "bytes": 957,
+      "sha256": "4482bd004e12503d4005cb4ff4fb534dd58c03863b874ea95e988c3779f73ef5"
+    },
+    {
+      "file": "data/raw/osm/mataur_surroundings_20261211T155447279001Z.osm",
+      "bytes": 2796754,
+      "sha256": "633392127a5b8384798abfb89489c4bac14bb2e083e64bff630a3b4cc537baab"
+    },
+    {
+      "file": "data/reference/challenge.pdf",
+      "bytes": 222600,
+      "sha256": "4c63e5c7953f3bf1eec78c90d056548dc070e05824f3d149fd3fb86d73c9f542"
+    },
+    {
+      "file": "data/study_area.json",
+      "bytes": 1523,
+      "sha256": "831e4f12fb97076dbabc34bf93b32c39f2595855372c7cffce7dc6130f11013c"
+    },
+    {
+      "file": "docs/DATA_DICTIONARY.md",
+      "bytes": 9521,
+      "sha256": "2809f0e55dde3408d156402e41202423465a382bf99a76f877d0a52906e4f154"
+    },
+    {
+      "file": "docs/DEMO.md",
+      "bytes": 1729,
+      "sha256": "458f0bd6ab4bbf47c588c0b1164821a84ee5773e3917e86d47ae965367248d0d"
+    },
+    {
+      "file": "docs/LEARNING_GUIDE.md",
+      "bytes": 4369,
+      "sha256": "007ffbb7b43165aeb7726acafba240e123bd8c582ef2e7e21d5fa7b6d367da4d"
+    },
+    {
+      "file": "docs/SUBMISSION_CHECKLIST.md",
+      "bytes": 1306,
+      "sha256": "2e8a74d2aa93d3a609c64d6bb2fe63460c7ab0c70c713ed7a64fd787625dc83a"
+    },
+    {
+      "file": "FILE_GUIDE.md",
+      "bytes": 14219,
+      "sha256": "3c3b0fe5567c122f2d5eb8f187a6c836787a37b17cadab875b28973fa2a0f881"
+    },
+    {
+      "file": "ontology/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "ontology/knowledge_graph.json",
+      "bytes": 723616,
+      "sha256": "7a88f41687b5de14229d04f9e82215ecb3d89d8dc63095382e25eb38c7803264"
+    },
+    {
+      "file": "ontology/knowledge_graph.ttl",
+      "bytes": 696332,
+      "sha256": "75ca7332db5041909f1e047e3d8c64c821abf533c71ebdef51c23de26a26ed27"
+    },
+    {
+      "file": "ontology/ontology.ttl",
+      "bytes": 3754,
+      "sha256": "af763af7c919c2d1bde7671147a779755587222ebd4c16c4fd5cc074e830cf09"
+    },
+    {
+      "file": "ontology/ontology_diagram.png",
+      "bytes": 92330,
+      "sha256": "13242a977b0c2242e4f40f70133223795dcdf99a15324fae4985aefd8c3da619"
+    },
+    {
+      "file": "ontology/ontology_diagram.svg",
+      "bytes": 66444,
+      "sha256": "20db19df3b1daec2b1c47a67066cbed92d7d85ee03ffc2920205e89a73b4cb27"
+    },
+    {
+      "file": "ontology/README.md",
+      "bytes": 2447,
+      "sha256": "7ac09f809c6e9f8750cf056a39655cd354fa8027771cf0a6dab8b04f3ba6d84f"
+    },
+    {
+      "file": "outputs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "outputs/acquisition_log.md",
+      "bytes": 9911,
+      "sha256": "942f1d8d31b27e3dba8527bd914e6e2f5dfc2f0af3a764f12c69ed4593443632"
+    },
+    {
+      "file": "outputs/answers.json",
+      "bytes": 530440,
+      "sha256": "0c7495df29c7888fe25fa2a2f629018125e1a8563ce24d57844f2b4848864f03"
+    },
+    {
+      "file": "outputs/answers.md",
+      "bytes": 5253,
+      "sha256": "03817be84759abc93cabf763518ef41b41d317896597760fd739db63676f0f8d"
+    },
+    {
+      "file": "outputs/answers_postgres.json",
+      "bytes": 530440,
+      "sha256": "0c7495df29c7888fe25fa2a2f629018125e1a8563ce24d57844f2b4848864f03"
+    },
+    {
+      "file": "outputs/answers_sqlite.json",
+      "bytes": 530423,
+      "sha256": "95b39372407dc61e948a79e261723b7da39b5051e4ddee51fe73374eae230238"
+    },
+    {
+      "file": "outputs/bhunaksha_geometry_followup_20261211T155909904955Z.json",
+      "bytes": 1897,
+      "sha256": "df7c44d116e18fc70708f65434fae7f65663625829ced79cb98a60fe95d009a2"
+    },
+    {
+      "file": "outputs/bhunaksha_retry_20261211T155740662191Z.json",
+      "bytes": 4901,
+      "sha256": "ac709c41d77d72ac74faa24522f9f907e8d90f93e6d945f6db539c7424abc45f"
+    },
+    {
+      "file": "outputs/database_dump_validation.json",
+      "bytes": 349,
+      "sha256": "ba730fb20311909fe7c0165596658587603f94b024fd72953d28a8430ea15327"
+    },
+    {
+      "file": "outputs/database_postgres.json",
+      "bytes": 736,
+      "sha256": "ad42e3dfa1c2fbe5eccfa07639c4f1268861b6d61dc5452403d123fe1051a4be"
+    },
+    {
+      "file": "outputs/database_sqlite.json",
+      "bytes": 370,
+      "sha256": "baf0094454b716f3706be47f01357202d3f3c50c6508d0b681b44353d5bbaa2f"
+    },
+    {
+      "file": "outputs/demo_land.html",
+      "bytes": 3541,
+      "sha256": "de653888b44607c5686fc77f0376bfbd707a26359b604d5c62b0a47aa98f0123"
+    },
+    {
+      "file": "outputs/demo_observations.html",
+      "bytes": 2706,
+      "sha256": "ab9aad9907f572189300e85831c3e4dd5292576dd7256539adca4184ff62d50e"
+    },
+    {
+      "file": "outputs/demo_pipeline.html",
+      "bytes": 3009,
+      "sha256": "923a71a13df75ab52a8df3fe0f56a27dda0488e64b69e12adf5c307ff8449313"
+    },
+    {
+      "file": "outputs/graph_overview.png",
+      "bytes": 250724,
+      "sha256": "487b713d36f2540550e3913836f11347139ae7a3bcbb3a439419198c23f17f23"
+    },
+    {
+      "file": "outputs/graph_overview.svg",
+      "bytes": 129542,
+      "sha256": "838a740c2bcf59335c0870feeca8214ad3552e528750038453f7e80852ce92ff"
+    },
+    {
+      "file": "outputs/heuro_postgis_dump.sql",
+      "bytes": 2192101,
+      "sha256": "c1d0eb4364b0aa7a0fffa07532d6eb5062d82e9d82c3955d98b8145796e1607e"
+    },
+    {
+      "file": "outputs/normalization_report.json",
+      "bytes": 592,
+      "sha256": "b41ee0af46148b788519fb397ced762037f09f617c08efe0be58321e93d9bc48"
+    },
+    {
+      "file": "outputs/pipeline_run.log",
+      "bytes": 3995,
+      "sha256": "e8aeacd80fde20b9822c9121e5c46a806c270c04763ac5b9fe6a82392ba826f3"
+    },
+    {
+      "file": "outputs/previews/parcel_798_official_map.metadata.json",
+      "bytes": 425,
+      "sha256": "d04561524c55f3ca82e59fb511d821c5a462f4386da8831731cb3f57863502b0"
+    },
+    {
+      "file": "outputs/previews/parcel_798_official_map.png",
+      "bytes": 11692,
+      "sha256": "8e924b86adcd3a3511c98580495b01b327a3ac414adedda1ccd666b402ae94ad"
+    },
+    {
+      "file": "outputs/raw_acquisition_20261211T155447279001Z.json",
+      "bytes": 22468,
+      "sha256": "6a10bcfba975933ec18874275fd64921eee1f1fd04078848e3d484c32bf65d52"
+    },
+    {
+      "file": "outputs/raw_data_inventory.json",
+      "bytes": 30120,
+      "sha256": "a84f1a1450f1f59abfac9f5639b28dae169d812b8d16f7e10079239d3384c936"
+    },
+    {
+      "file": "outputs/raw_data_inventory.md",
+      "bytes": 4744,
+      "sha256": "017eee456708926d99ba1eb31bebfa929dbe48a0ad47c344700a37aef2c4ff8d"
+    },
+    {
+      "file": "outputs/reproducibility.json",
+      "bytes": 1611,
+      "sha256": "e959bc7c0d4644d5e6ef28e77890f2d6865f4d01a18a302f1a8c541fe13fa907"
+    },
+    {
+      "file": "outputs/run_report.json",
+      "bytes": 1047,
+      "sha256": "c46bf906b9f3c039a399ad937749a9bb1f3796c8aba1a919514ef6367f77c52b"
+    },
+    {
+      "file": "outputs/run_report_postgres.json",
+      "bytes": 1047,
+      "sha256": "c46bf906b9f3c039a399ad937749a9bb1f3796c8aba1a919514ef6367f77c52b"
+    },
+    {
+      "file": "outputs/run_report_sqlite.json",
+      "bytes": 1045,
+      "sha256": "5646e78f7393ccdc85d5d3a21b1200897f7fb74b4f5f93020a5ec40ff133dc60"
+    },
+    {
+      "file": "outputs/satellite_acquisition_20261211T155716371311Z.json",
+      "bytes": 8190,
+      "sha256": "066a8bd830591f87fc3ac6606190bf5099131c05032153d9e0ee605d8bc0535d"
+    },
+    {
+      "file": "outputs/screenshot_manifest.json",
+      "bytes": 698,
+      "sha256": "cbe83136d4f54c0d8ab44c4304b81dbe87af68439c9e5d90f81c50f57283f381"
+    },
+    {
+      "file": "outputs/screenshots/01_pipeline.png",
+      "bytes": 80735,
+      "sha256": "9b4945b4f00623e10ca46744e02eed526179c8184bef1cf17fe01d1451fb7024"
+    },
+    {
+      "file": "outputs/screenshots/02_land_queries.png",
+      "bytes": 78964,
+      "sha256": "624f23ee0d596b6b4dfa15ea8653803787a60d12b8dff4c080a766e83b1aecf1"
+    },
+    {
+      "file": "outputs/screenshots/03_map_climate_graph_queries.png",
+      "bytes": 224101,
+      "sha256": "a166ff361d0b52e845d31cb470b91236a4342c9b0fb687f4015f7ad53277a049"
+    },
+    {
+      "file": "outputs/validation.json",
+      "bytes": 178,
+      "sha256": "9038cfe55d060ebf28dd07f653622dfcf00116e7e9b3059d44b0bc544bed4085"
+    },
+    {
+      "file": "outputs/validation.log",
+      "bytes": 1938,
+      "sha256": "5c3ab7abc801e88aef00de0d6dc58356b887b238f1e18ee59295bcc564dd143b"
+    },
+    {
+      "file": "README.md",
+      "bytes": 15840,
+      "sha256": "5b012a245aaf1245c766ad7a3e5b22ebcde7969da7a707a1e84c0a1325a375e7"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 242,
+      "sha256": "e98334be75f228c48bc1327a451902958dc1e0d2955829b627af46064d3ef3b7"
+    },
+    {
+      "file": "scripts/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/answer_questions.py",
+      "bytes": 5651,
+      "sha256": "ff67777f0692a232feabd33d542a5adff8b09415a3b357c336c0438c6c7e70fc"
+    },
+    {
+      "file": "scripts/build_graph.py",
+      "bytes": 8882,
+      "sha256": "02b036018ee3ef4de5e7e12ae7971945e1e59927bc8a7606132900b497ebf8b3"
+    },
+    {
+      "file": "scripts/collect_bhunaksha.py",
+      "bytes": 8842,
+      "sha256": "ea92837bc2ce9135e71b3e0eebbc0f326c8302f5c916d2510cc3b27f914fa8e4"
+    },
+    {
+      "file": "scripts/collect_geodashboard.py",
+      "bytes": 4558,
+      "sha256": "618511b08d4f2bb7543d4da2a6d2737f14252d5ca73f7300dc9d6417568fe703"
+    },
+    {
+      "file": "scripts/collect_raw_sources.py",
+      "bytes": 13763,
+      "sha256": "16f1ff0f4070ab1f790205c6559b791c904a3cde502538c34a354e96121f6cdf"
+    },
+    {
+      "file": "scripts/collect_satellite_imagery.py",
+      "bytes": 9460,
+      "sha256": "b68c24a472db737ef10ab9098e26e4eb556a0feeb194bdbd97227a2c27051270"
+    },
+    {
+      "file": "scripts/database.py",
+      "bytes": 11359,
+      "sha256": "c13f1d06cdf0bed30e734808c10c331bbe81f1ff305388fc1db8d85abb14563b"
+    },
+    {
+      "file": "scripts/export_database.py",
+      "bytes": 2666,
+      "sha256": "ba037ad9d78ab184fb89d8ec6a94d5c65041c1da34f99321458fbaefed3c34e8"
+    },
+    {
+      "file": "scripts/finish_documentation.py",
+      "bytes": 38163,
+      "sha256": "fbfeca7267b17fceee912224dbeb275134ecaf783ad7389c43a0ef12602f5c5a"
+    },
+    {
+      "file": "scripts/make_screenshots.py",
+      "bytes": 2207,
+      "sha256": "704cdbf3acfdc3e8f3d5dac2b86ec5f122198708b9b3aa686622d32118f77699"
+    },
+    {
+      "file": "scripts/normalize.py",
+      "bytes": 22284,
+      "sha256": "c96cd9f35c73fa7b70ceeb36b1a8e1c05eaa70bd727d1fde94f225e26700972d"
+    },
+    {
+      "file": "scripts/package_submission.py",
+      "bytes": 2641,
+      "sha256": "67fe98e85d67d75b04e2ab84a802a6b3c08aa372b63816d332107dd4ed5832be"
+    },
+    {
+      "file": "scripts/project.py",
+      "bytes": 2468,
+      "sha256": "c2b89b3c6b0e2fd1bd0f5fe0322ad5da1198f126905c33656e877aabba3a6455"
+    },
+    {
+      "file": "scripts/render_submission.py",
+      "bytes": 12148,
+      "sha256": "2bea4b5b9898033aa56f6df17a268ffdae9a04e7a60e2561c197249b8ddf50b1"
+    },
+    {
+      "file": "scripts/run_checks.py",
+      "bytes": 1095,
+      "sha256": "b0f5914af808730447011058ffd160b8f183c30011b61323684d7d6e5f34edd4"
+    },
+    {
+      "file": "scripts/run_pipeline.py",
+      "bytes": 2136,
+      "sha256": "3cff017427ac5c06633901fd007abca4d1b83ef2fc3e00cb4908921ae0fa2d12"
+    },
+    {
+      "file": "scripts/setup_database.py",
+      "bytes": 1296,
+      "sha256": "2b841d3dd8d91eb5a83f2b3bd0a7e3ecca93ec45c937b2edee429fe2c405dd55"
+    },
+    {
+      "file": "scripts/verify_raw_sources.py",
+      "bytes": 9246,
+      "sha256": "85e6820fb8ee84708baa00cd91e74724a52cb076341c141276ae9b3f647a8aad"
+    },
+    {
+      "file": "sql/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sql/FILE_GUIDE.md",
+      "bytes": 636,
+      "sha256": "e5bf1a824acd8ce0b076e23bf66e3a97f2dd43c3de705dab8de40cc0898c6adf"
+    },
+    {
+      "file": "sql/queries.sql",
+      "bytes": 2591,
+      "sha256": "aed9d72b86c71caf0a477e29209cf75b08d2be93ea8d22f874b214897974ac27"
+    },
+    {
+      "file": "sql/schema.sql",
+      "bytes": 7518,
+      "sha256": "2d9367d79aff9f9c1fa7b66c4cce7857d785571755baad584d31b9051ff3f4f8"
+    },
+    {
+      "file": "sql/sqlite_schema.sql",
+      "bytes": 6634,
+      "sha256": "98e48a5f492710590d5a1d6771c659516671e41bdd8923523f5a2475eca99870"
+    },
+    {
+      "file": "tests/test_pipeline.py",
+      "bytes": 5903,
+      "sha256": "f35778f55bfd2ea8233c27b2435e566c2baea8f2c1e47fa3bda630c1408b4c86"
+    }
+  ],
+  "note": "This manifest excludes its own hash to avoid a circular fingerprint. It is included in the archive.",
+  "excluded": "Local .env, virtual environment, browser/Python caches, SQLite snapshot, Git internals, and archive directory."
+}

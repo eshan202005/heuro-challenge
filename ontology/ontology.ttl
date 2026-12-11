@@ -1,0 +1,114 @@
+@prefix heuro: <https://example.org/heuro/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+heuro:Canal a owl:Class ;
+    rdfs:label "Canal" ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:District a owl:Class ;
+    rdfs:label "District" ;
+    rdfs:subClassOf heuro:AdministrativeArea .
+
+heuro:RailwayLine a owl:Class ;
+    rdfs:label "RailwayLine" ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:RailwayStation a owl:Class ;
+    rdfs:label "RailwayStation" ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:Road a owl:Class ;
+    rdfs:label "Road" ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:State a owl:Class ;
+    rdfs:label "State" ;
+    rdfs:subClassOf heuro:AdministrativeArea .
+
+heuro:Tehsil a owl:Class ;
+    rdfs:label "Tehsil" ;
+    rdfs:subClassOf heuro:AdministrativeArea .
+
+heuro:Village a owl:Class ;
+    rdfs:label "Village" ;
+    rdfs:subClassOf heuro:AdministrativeArea .
+
+heuro:Waterway a owl:Class ;
+    rdfs:label "Waterway" ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:derived_from a owl:ObjectProperty ;
+    rdfs:comment "Evidence source used for this entity or claim." ;
+    rdfs:range heuro:Source .
+
+heuro:geometry_json a owl:DatatypeProperty ;
+    rdfs:comment "Exact parcel polygon remains null if unavailable." .
+
+heuro:has_climate_observation a owl:ObjectProperty ;
+    rdfs:comment "Source series linked through the assignment village request coordinate; not measured inside the parcel." ;
+    rdfs:domain heuro:Parcel ;
+    rdfs:range heuro:ClimateObservation .
+
+heuro:khasra_no a owl:DatatypeProperty ;
+    rdfs:comment "Plot label scoped by village; a scalar identifier rather than a separate class here." .
+
+heuro:khata_no a owl:DatatypeProperty ;
+    rdfs:comment "Recorded account identifier; text preserves leading zeros." .
+
+heuro:located_in a owl:ObjectProperty ;
+    rdfs:comment "Recorded administrative containment: parcel/village/tehsil/district/state." ;
+    rdfs:range heuro:AdministrativeArea .
+
+heuro:ndvi a owl:DatatypeProperty ;
+    rdfs:comment "Exact scalar remains absent when only browse imagery exists." .
+
+heuro:near a owl:ObjectProperty ;
+    rdfs:comment "Mapped feature within 5000 m of estimated official-envelope midpoint. Straight-line local projected distance, not boundary/travel distance." ;
+    rdfs:domain heuro:Parcel ;
+    rdfs:range heuro:Infrastructure .
+
+heuro:observed_in a owl:ObjectProperty ;
+    rdfs:comment "Reference browse image whose window contains the estimated parcel point; no exact parcel NDVI inferred." ;
+    rdfs:domain heuro:Parcel ;
+    rdfs:range heuro:SatelliteImage .
+
+heuro:owned_by a owl:ObjectProperty ;
+    rdfs:comment "Recorded current holder; not a legal adjudication. Shares are edge properties." ;
+    rdfs:domain heuro:Parcel ;
+    rdfs:range heuro:Owner .
+
+heuro:reference_location a owl:ObjectProperty ;
+    rdfs:comment "Estimated point from official plot envelope; not an exact polygon or surveyed centroid." ;
+    rdfs:domain heuro:Parcel ;
+    rdfs:range heuro:Location .
+
+heuro:sampled_at a owl:ObjectProperty ;
+    rdfs:comment "Coordinate used in the NASA request." ;
+    rdfs:domain heuro:ClimateObservation ;
+    rdfs:range heuro:Location .
+
+heuro:Owner a owl:Class ;
+    rdfs:label "Owner" .
+
+heuro:SatelliteImage a owl:Class ;
+    rdfs:label "SatelliteImage" .
+
+heuro:Source a owl:Class ;
+    rdfs:label "Source" .
+
+heuro:ClimateObservation a owl:Class ;
+    rdfs:label "ClimateObservation" .
+
+heuro:Location a owl:Class ;
+    rdfs:label "Location" .
+
+heuro:AdministrativeArea a owl:Class ;
+    rdfs:label "AdministrativeArea" .
+
+heuro:Parcel a owl:Class ;
+    rdfs:label "Parcel" .
+
+heuro:Infrastructure a owl:Class ;
+    rdfs:label "Infrastructure" .
+

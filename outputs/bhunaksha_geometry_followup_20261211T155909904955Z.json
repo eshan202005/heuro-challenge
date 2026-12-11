@@ -1,0 +1,43 @@
+[
+  {
+    "metadata_kind": "Project-created acquisition metadata, not an original response",
+    "source": "bhunaksha",
+    "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/v1/khasramap/plot?bhucode=13800732118661&id=hw9griQZShOIXm1L0veevw",
+    "requested_at_utc": "2026-12-11T15:59:09.907350+00:00",
+    "context": {
+      "giscode": "13800732118661",
+      "plot_no": "798",
+      "plot_id": "hw9griQZShOIXm1L0veevw",
+      "purpose": "Original parcel geometry response"
+    },
+    "request_method": "POST",
+    "request_body_utf8": "{}",
+    "status": "failed",
+    "http_status": 401,
+    "error": "HTTP Error 401: ",
+    "retrieved_at_utc": "2026-12-11T15:59:10.352919+00:00",
+    "file": "data/raw/bhunaksha/parcel_798_geometry_20261211T155909904955Z.error-body",
+    "bytes": 52,
+    "sha256": "682c94f27f666719b2798612fa629eceba4f04ddc0c679f8e03fe80febf2bd90"
+  },
+  {
+    "metadata_kind": "Project-created acquisition metadata, not an original response",
+    "source": "bhunaksha",
+    "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getVVVVExtentGeoref",
+    "requested_at_utc": "2026-12-11T15:59:09.908776+00:00",
+    "context": {
+      "purpose": "Original map CRS and extent; district, tehsil, village selected as in public portal"
+    },
+    "request_method": "POST",
+    "request_body_utf8": "gisLevels=138%2C00732%2C118661",
+    "status": "downloaded",
+    "http_status": 200,
+    "content_type": "application/json",
+    "final_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getVVVVExtentGeoref",
+    "response_date": "Fri, 11 Dec 2026 15:59:10 GMT",
+    "retrieved_at_utc": "2026-12-11T15:59:10.411903+00:00",
+    "file": "data/raw/bhunaksha/mataur_map_reference_20261211T155909904955Z.json",
+    "bytes": 291,
+    "sha256": "3dd1d35a3e5b1324fdc8b9a42cedc0c9c31d1c8467ea51c6cebab2a06bffeff6"
+  }
+]

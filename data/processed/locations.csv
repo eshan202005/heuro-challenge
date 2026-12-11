@@ -1,0 +1,3 @@
+﻿location_id,latitude,longitude,basis,quality,source_crs,source_id
+Location_parcel_reference,29.139573302005495,77.7112264353837,official_plot_envelope_midpoint,estimated,EPSG:32644,SRC_7f7b086ba98b
+Location_climate_request,29.1378,77.7162,assignment_village_reference_used_in_NASA_request,approximate_village_reference,EPSG:4326,SRC_c7abad9dd0bb

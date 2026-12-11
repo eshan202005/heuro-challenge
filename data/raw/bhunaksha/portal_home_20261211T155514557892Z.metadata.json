@@ -1,0 +1,18 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "bhunaksha",
+  "source_url": "https://upbhunaksha.gov.in/",
+  "requested_at_utc": "2026-12-11T15:55:14.558459+00:00",
+  "context": {
+    "purpose": "Inspect public portal links for official parcel-data acquisition"
+  },
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "final_url": "https://upbhunaksha.gov.in/",
+  "response_date": "Fri, 11 Dec 2026 15:53:29 GMT",
+  "retrieved_at_utc": "2026-12-11T15:55:15.383383+00:00",
+  "file": "data/raw/bhunaksha/portal_home_20261211T155514557892Z.html",
+  "bytes": 61851,
+  "sha256": "127fe8e0e83dc3d6a79dca0d1dae5394c38b4bf4f52fc5cb02383119e18a6ac6"
+}

@@ -1,0 +1,20 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "gibs",
+  "source_url": "https://gibs.earthdata.nasa.gov/legends/MODIS_NDVI_H.png",
+  "requested_at_utc": "2026-12-11T15:57:17.334977+00:00",
+  "context": {
+    "layer": "MODIS_Terra_NDVI_8Day",
+    "purpose": "Original browse-image legend; not a parcel measurement"
+  },
+  "request_method": "GET",
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "image/png",
+  "final_url": "https://gibs.earthdata.nasa.gov/legends/MODIS_NDVI_H.png",
+  "response_date": "Fri, 11 Dec 2026 15:57:17 GMT",
+  "retrieved_at_utc": "2026-12-11T15:57:17.923896+00:00",
+  "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_legend_20261211T155716371311Z.png",
+  "bytes": 3960,
+  "sha256": "e286f909bb2545e8d1279d2759c81e11bc3bac2b85793f4bc66295797d8685bc"
+}

@@ -1,0 +1,14 @@
+{
+  "file": "outputs/heuro_postgis_dump.sql",
+  "sha256": "c1d0eb4364b0aa7a0fffa07532d6eb5062d82e9d82c3955d98b8145796e1607e",
+  "bytes": 2192101,
+  "contains_local_password": false,
+  "restore_verified": true,
+  "restored_counts": {
+    "owners": 16,
+    "climate": 31,
+    "nodes": 412,
+    "edges": 810,
+    "provenance": 5008
+  }
+}

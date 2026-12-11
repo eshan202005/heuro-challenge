@@ -1,0 +1,18 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "bhunaksha",
+  "source_url": "https://upbhunaksha.gov.in/main-ZO5QKLE3.js",
+  "requested_at_utc": "2026-12-11T15:56:09.604491+00:00",
+  "context": {
+    "purpose": "Public frontend script referenced by the saved official homepage; acquisition troubleshooting only"
+  },
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "application/javascript",
+  "final_url": "https://upbhunaksha.gov.in/main-ZO5QKLE3.js",
+  "response_date": "Fri, 11 Dec 2026 15:54:24 GMT",
+  "retrieved_at_utc": "2026-12-11T15:56:13.147831+00:00",
+  "file": "data/raw/bhunaksha/public_portal_client_20261211T155609603930Z.js",
+  "bytes": 3231077,
+  "sha256": "a8be9ad12ba317315d3260101eaceb006db1d6de176f62e186b41fce56de5796"
+}

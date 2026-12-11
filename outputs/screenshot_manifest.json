@@ -1,0 +1,26 @@
+{
+  "method": "Actual headless Edge captures of local generated query reports",
+  "screenshots": [
+    {
+      "source": "outputs/demo_pipeline.html",
+      "screenshot": "outputs/screenshots/01_pipeline.png",
+      "bytes": 80735,
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "source": "outputs/demo_land.html",
+      "screenshot": "outputs/screenshots/02_land_queries.png",
+      "bytes": 78964,
+      "width": 1440,
+      "height": 1350
+    },
+    {
+      "source": "outputs/demo_observations.html",
+      "screenshot": "outputs/screenshots/03_map_climate_graph_queries.png",
+      "bytes": 224101,
+      "width": 1440,
+      "height": 1850
+    }
+  ]
+}

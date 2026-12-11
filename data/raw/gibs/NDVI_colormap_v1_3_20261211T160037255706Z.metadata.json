@@ -1,0 +1,19 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "gibs",
+  "source_url": "https://gibs.earthdata.nasa.gov/colormaps/v1.3/MODIS_NDVI.xml",
+  "requested_at_utc": "2026-12-11T16:00:37.257116+00:00",
+  "context": {
+    "purpose": "Original numerical-range-to-colour mapping advertised in NASA WMTS catalogue; not an exact parcel NDVI measurement"
+  },
+  "request_method": "GET",
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "text/xml",
+  "final_url": "https://gibs.earthdata.nasa.gov/colormaps/v1.3/MODIS_NDVI.xml",
+  "response_date": "Fri, 11 Dec 2026 16:00:37 GMT",
+  "retrieved_at_utc": "2026-12-11T16:00:37.908908+00:00",
+  "file": "data/raw/gibs/NDVI_colormap_v1_3_20261211T160037255706Z.xml",
+  "bytes": 27852,
+  "sha256": "3cf93d3486be812170d41374bc489cc9614c6235e9b36d990e0b648d127eada6"
+}

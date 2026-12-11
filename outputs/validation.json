@@ -1,0 +1,9 @@
+{
+  "checked_at_utc": "2026-12-11T18:29:12.130667+00:00",
+  "backend": "postgres",
+  "tests_run": 14,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+}

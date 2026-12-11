@@ -1,0 +1,21 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "osm",
+  "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=77.6762%2C29.0978%2C77.7562%2C29.1778",
+  "requested_at_utc": "2026-12-11T15:54:47.281707+00:00",
+  "context": {
+    "bbox": "77.6762,29.0978,77.7562,29.1778",
+    "bbox_order": "west,south,east,north",
+    "license": "ODbL",
+    "attribution": "OpenStreetMap contributors"
+  },
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "application/xml; charset=utf-8",
+  "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=77.6762%2C29.0978%2C77.7562%2C29.1778",
+  "response_date": "Fri, 11 Dec 2026 15:54:48 GMT",
+  "retrieved_at_utc": "2026-12-11T15:54:49.446827+00:00",
+  "file": "data/raw/osm/mataur_surroundings_20261211T155447279001Z.osm",
+  "bytes": 2796754,
+  "sha256": "633392127a5b8384798abfb89489c4bac14bb2e083e64bff630a3b4cc537baab"
+}

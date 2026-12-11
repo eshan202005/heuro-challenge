@@ -1,0 +1,38 @@
+{
+  "configuration_kind": "Project study-area selection; not an original source response",
+  "selected_at_utc": "2026-12-11T15:51:20.071160+00:00",
+  "assignment_identifiers": {
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district": "Meerut",
+    "district_code": "138",
+    "tehsil": "Sardhana",
+    "tehsil_code": "00732",
+    "village": "Mataur",
+    "village_code": "118661"
+  },
+  "selected_parcel": {
+    "khasra_no": "798",
+    "khata_no": "00155",
+    "gata_unique_code": "1186610798000012",
+    "record_evidence": "data/raw/bhulekh/mataur_118661_khasra_798_khatauni_2026-12-11.pdf",
+    "geometry_status": "public_map_and_bounds_acquired_exact_vector_requires_authorization",
+    "geometry": null,
+    "source_bounds": {
+      "xmin": 179996.1350088003,
+      "ymin": 3227910.8338441574,
+      "xmax": 180027.67547068227,
+      "ymax": 3227937.7940220055
+    },
+    "source_crs": "EPSG:32644",
+    "source_bounds_evidence": "data/raw/bhunaksha/parcel_798_geometry_lookup_20261211T155740662191Z.json",
+    "source_crs_evidence": "data/raw/bhunaksha/mataur_map_reference_20261211T155909904955Z.json",
+    "map_preview": "outputs/previews/parcel_798_official_map.png",
+    "exact_vector_status": "HTTP 401 Missing or invalid Authorization header; no bypass attempted"
+  },
+  "assignment_village_reference_point": {
+    "latitude": 29.137756,
+    "longitude": 77.71622,
+    "scope": "Approximate village centroid from assignment, not a verified parcel point"
+  }
+}

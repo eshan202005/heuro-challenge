@@ -1,0 +1,19 @@
+{
+  "backend": "sqlite",
+  "version": "3.50.4",
+  "row_counts": {
+    "sources": 22,
+    "states": 1,
+    "districts": 1,
+    "tehsils": 1,
+    "villages": 1,
+    "locations": 2,
+    "parcels": 1,
+    "owners": 16,
+    "ownership": 16,
+    "infrastructure": 340,
+    "climate_observations": 31,
+    "satellite_images": 3,
+    "provenance": 5008
+  }
+}

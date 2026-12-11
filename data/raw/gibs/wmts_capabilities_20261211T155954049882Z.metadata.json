@@ -1,0 +1,19 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "gibs",
+  "source_url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
+  "requested_at_utc": "2026-12-11T15:59:54.050412+00:00",
+  "context": {
+    "purpose": "Original layer definitions, native tile matrices, dates, and metadata links; WMS product-metadata links returned directory listings"
+  },
+  "request_method": "GET",
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "text/xml; charset=UTF-8",
+  "final_url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
+  "response_date": "Fri, 11 Dec 2026 15:59:54 GMT",
+  "retrieved_at_utc": "2026-12-11T15:59:55.733382+00:00",
+  "file": "data/raw/gibs/wmts_capabilities_20261211T155954049882Z.xml",
+  "bytes": 5950678,
+  "sha256": "06be9c2c454fcb99ccf07d4e7a90286204e1f22f05ff9273944559c645c93778"
+}

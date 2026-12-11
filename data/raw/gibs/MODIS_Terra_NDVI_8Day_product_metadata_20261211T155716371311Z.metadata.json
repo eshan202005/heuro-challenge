@@ -1,0 +1,20 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "gibs",
+  "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day",
+  "requested_at_utc": "2026-12-11T15:57:17.056289+00:00",
+  "context": {
+    "layer": "MODIS_Terra_NDVI_8Day",
+    "purpose": "Original product metadata advertised in WMS catalogue"
+  },
+  "request_method": "GET",
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "text/html;charset=ISO-8859-1",
+  "final_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day",
+  "response_date": "Fri, 11 Dec 2026 15:57:17 GMT",
+  "retrieved_at_utc": "2026-12-11T15:57:17.632632+00:00",
+  "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml",
+  "bytes": 951,
+  "sha256": "f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0"
+}

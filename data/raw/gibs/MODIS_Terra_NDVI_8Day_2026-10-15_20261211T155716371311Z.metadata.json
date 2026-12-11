@@ -1,0 +1,40 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "gibs",
+  "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_NDVI_8Day&STYLES=&SRS=EPSG%3A4326&BBOX=77.6662%2C29.0878%2C77.7662%2C29.1878&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-15",
+  "requested_at_utc": "2026-12-11T15:57:16.376348+00:00",
+  "context": {
+    "layer": "MODIS_Terra_NDVI_8Day",
+    "requested_date": "2026-10-15",
+    "bbox": [
+      77.6662,
+      29.0878,
+      77.7662,
+      29.1878
+    ],
+    "bbox_order": "west,south,east,north (WMS 1.1.1 EPSG:4326)",
+    "coordinate_scope": "Window around assignment village reference point; not parcel geometry",
+    "image_kind": "Rendered GIBS browse imagery, not a scientific measurement raster",
+    "pixel_dimensions_are_not_native_sensor_resolution": true,
+    "ndvi_scalar": null,
+    "advertised_time_dimension": [
+      {
+        "name": "time",
+        "units": "ISO8601",
+        "default": "2026-12-01",
+        "nearestValue": "0",
+        "values": "2025-02-12/2026-02-08/P1D,2026-02-10/2026-12-01/P1D"
+      }
+    ]
+  },
+  "request_method": "GET",
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "image/png",
+  "final_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_NDVI_8Day&STYLES=&SRS=EPSG%3A4326&BBOX=77.6662%2C29.0878%2C77.7662%2C29.1878&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-15",
+  "response_date": "Fri, 11 Dec 2026 15:57:17 GMT",
+  "retrieved_at_utc": "2026-12-11T15:57:17.475233+00:00",
+  "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.png",
+  "bytes": 9901,
+  "sha256": "228a026d355b372cec1becd795428fb5e7460ad167b0ad0aa1b8d086bca25b2f"
+}

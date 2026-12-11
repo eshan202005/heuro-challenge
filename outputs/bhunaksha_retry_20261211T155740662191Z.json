@@ -1,0 +1,105 @@
+{
+  "results": [
+    {
+      "acquisition": {
+        "metadata_kind": "Project-created acquisition metadata, not an original response",
+        "source": "bhunaksha",
+        "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotInfo",
+        "requested_at_utc": "2026-12-11T15:57:40.666332+00:00",
+        "context": {
+          "giscode": "13800732118661",
+          "plot_no": "798",
+          "endpoint_discovery": "Official public homepage -> main-ZO5QKLE3.js -> public map service methods",
+          "purpose": "Collect parcel evidence and retry the earlier frontend report with actual plot 798 instead of undefined"
+        },
+        "request_method": "POST",
+        "request_body_utf8": "{\"gisCode\": \"13800732118661\", \"plotNo\": \"798\"}",
+        "status": "downloaded",
+        "http_status": 200,
+        "content_type": "text/plain;charset=UTF-8",
+        "final_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotInfo",
+        "response_date": "Fri, 11 Dec 2026 15:57:40 GMT",
+        "retrieved_at_utc": "2026-12-11T15:57:41.195422+00:00",
+        "file": "data/raw/bhunaksha/parcel_798_plot_info_20261211T155740662191Z.html",
+        "bytes": 9487,
+        "sha256": "656d552990f90a8095ddb2482cd54004ad2fbfe39bf03d473c217461a15ad1ef"
+      },
+      "response_type": "text",
+      "response_preview": "Khata No: 00155   Plot No: 798    Area : 0.025000 Hectare\n\n\nOwner Details For Khata No.:- 00155\n1 :-  नाम :   अंकित चौहान     संरक्षक का नाम : ब्रजभूषण     निवास स्थान : नि.ग्राम\n2 :-  नाम :   अजीत सि"
+    },
+    {
+      "acquisition": {
+        "metadata_kind": "Project-created acquisition metadata, not an original response",
+        "source": "bhunaksha",
+        "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotByPlotNo",
+        "requested_at_utc": "2026-12-11T15:57:40.664633+00:00",
+        "context": {
+          "giscode": "13800732118661",
+          "plot_no": "798",
+          "endpoint_discovery": "Official public homepage -> main-ZO5QKLE3.js -> public map service methods",
+          "purpose": "Collect parcel evidence and retry the earlier frontend report with actual plot 798 instead of undefined"
+        },
+        "request_method": "POST",
+        "request_body_utf8": "giscode=13800732118661&plotno=798",
+        "status": "downloaded",
+        "http_status": 200,
+        "content_type": "application/json",
+        "final_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotByPlotNo",
+        "response_date": "Fri, 11 Dec 2026 15:55:55 GMT",
+        "retrieved_at_utc": "2026-12-11T15:57:41.215669+00:00",
+        "file": "data/raw/bhunaksha/parcel_798_geometry_lookup_20261211T155740662191Z.json",
+        "bytes": 147,
+        "sha256": "915875327717de1237fdb7dbed84796351db84f696f62691d71cca673dbbf087"
+      },
+      "response_type": "dict",
+      "top_level_fields": [
+        "miny",
+        "minx",
+        "maxy",
+        "maxx",
+        "id",
+        "kide"
+      ],
+      "short_values": {
+        "miny": 3227910.8338441574,
+        "minx": 179996.1350088003,
+        "maxy": 3227937.7940220055,
+        "maxx": 180027.67547068227,
+        "id": "hw9griQZShOIXm1L0veevw",
+        "kide": "798"
+      }
+    },
+    {
+      "acquisition": {
+        "metadata_kind": "Project-created acquisition metadata, not an original response",
+        "source": "bhunaksha",
+        "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/api/plots?gisCode=13800732118661&plotNo=798&type=D",
+        "requested_at_utc": "2026-12-11T15:57:40.666674+00:00",
+        "context": {
+          "giscode": "13800732118661",
+          "plot_no": "798",
+          "endpoint_discovery": "Official public homepage -> main-ZO5QKLE3.js -> public map service methods",
+          "purpose": "Collect parcel evidence and retry the earlier frontend report with actual plot 798 instead of undefined"
+        },
+        "request_method": "GET",
+        "status": "downloaded",
+        "http_status": 200,
+        "content_type": "application/json",
+        "final_url": "https://upbhunaksha.gov.in/bhunakshaserver/api/plots?gisCode=13800732118661&plotNo=798&type=D",
+        "response_date": "Fri, 11 Dec 2026 15:57:40 GMT",
+        "retrieved_at_utc": "2026-12-11T15:57:41.305123+00:00",
+        "file": "data/raw/bhunaksha/parcel_798_map_report_20261211T155740662191Z.json",
+        "bytes": 15627,
+        "sha256": "a105164c419f6f522cd80f1db00c8118ac446020048bf1caa9b3ef96549cf864"
+      },
+      "response_type": "dict",
+      "top_level_fields": [
+        "imageBase64",
+        "scale"
+      ],
+      "short_values": {
+        "scale": "1:1785"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "metadata_kind": "Project-created acquisition metadata, not an original response",
+  "source": "gibs",
+  "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
+  "requested_at_utc": "2026-12-11T15:54:47.282818+00:00",
+  "context": {
+    "purpose": "Discover available imagery layers, dates, and supported formats before requesting data"
+  },
+  "status": "downloaded",
+  "http_status": 200,
+  "content_type": "text/xml; charset=UTF-8",
+  "final_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
+  "response_date": "Fri, 11 Dec 2026 15:54:48 GMT",
+  "retrieved_at_utc": "2026-12-11T15:54:49.098284+00:00",
+  "file": "data/raw/gibs/wms_capabilities_20261211T155447279001Z.xml",
+  "bytes": 2587401,
+  "sha256": "df6c48eefff0bf06a19124d805a4e594081f7f5929995bea11463f00428f5cf3"
+}

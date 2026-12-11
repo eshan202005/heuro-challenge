@@ -1,0 +1,823 @@
+{
+  "generated_at_utc": "2026-12-11T16:02:55.851100+00:00",
+  "original_responses_with_matching_fingerprints": 20,
+  "validation_counts": {
+    "usable_response": 17,
+    "authorization_required": 1,
+    "rejected_content": 2
+  },
+  "captures": [
+    {
+      "source_group": "bhulekh",
+      "metadata_file": "data/raw/bhulekh/mataur_118661_khasra_798_khatauni_2026-12-11.metadata.json",
+      "source_url": "https://upbhulekh.gov.in/#/udran_khatauni",
+      "http_status": null,
+      "file": "data/raw/bhulekh/mataur_118661_khasra_798_khatauni_2026-12-11.pdf",
+      "acquisition_status": "downloaded",
+      "bytes": 2233141,
+      "sha256": "143c7e0150b5bb8682c12016debd267bdff1596cec339a07998058f5c9b43089",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "bhunaksha",
+      "metadata_file": "data/raw/bhunaksha/mataur_map_reference_20261211T155909904955Z.metadata.json",
+      "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getVVVVExtentGeoref",
+      "http_status": 200,
+      "file": "data/raw/bhunaksha/mataur_map_reference_20261211T155909904955Z.json",
+      "acquisition_status": "downloaded",
+      "bytes": 291,
+      "sha256": "3dd1d35a3e5b1324fdc8b9a42cedc0c9c31d1c8467ea51c6cebab2a06bffeff6",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "bhunaksha",
+      "metadata_file": "data/raw/bhunaksha/parcel_798_geometry_20261211T155909904955Z.metadata.json",
+      "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/v1/khasramap/plot?bhucode=13800732118661&id=hw9griQZShOIXm1L0veevw",
+      "http_status": 401,
+      "file": "data/raw/bhunaksha/parcel_798_geometry_20261211T155909904955Z.error-body",
+      "acquisition_status": "failed",
+      "bytes": 52,
+      "sha256": "682c94f27f666719b2798612fa629eceba4f04ddc0c679f8e03fe80febf2bd90",
+      "hash_matches": true,
+      "validation": "authorization_required",
+      "note": "Original rejection preserved; no authorization bypass attempted."
+    },
+    {
+      "source_group": "bhunaksha",
+      "metadata_file": "data/raw/bhunaksha/parcel_798_geometry_lookup_20261211T155740662191Z.metadata.json",
+      "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotByPlotNo",
+      "http_status": 200,
+      "file": "data/raw/bhunaksha/parcel_798_geometry_lookup_20261211T155740662191Z.json",
+      "acquisition_status": "downloaded",
+      "bytes": 147,
+      "sha256": "915875327717de1237fdb7dbed84796351db84f696f62691d71cca673dbbf087",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "bhunaksha",
+      "metadata_file": "data/raw/bhunaksha/parcel_798_map_report_20261211T155740662191Z.metadata.json",
+      "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/api/plots?gisCode=13800732118661&plotNo=798&type=D",
+      "http_status": 200,
+      "file": "data/raw/bhunaksha/parcel_798_map_report_20261211T155740662191Z.json",
+      "acquisition_status": "downloaded",
+      "bytes": 15627,
+      "sha256": "a105164c419f6f522cd80f1db00c8118ac446020048bf1caa9b3ef96549cf864",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "bhunaksha",
+      "metadata_file": "data/raw/bhunaksha/parcel_798_plot_info_20261211T155740662191Z.metadata.json",
+      "source_url": "https://upbhunaksha.gov.in/bhunakshaserver/MapInfo/getPlotInfo",
+      "http_status": 200,
+      "file": "data/raw/bhunaksha/parcel_798_plot_info_20261211T155740662191Z.html",
+      "acquisition_status": "downloaded",
+      "bytes": 9487,
+      "sha256": "656d552990f90a8095ddb2482cd54004ad2fbfe39bf03d473c217461a15ad1ef",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "bhunaksha",
+      "metadata_file": "data/raw/bhunaksha/portal_home_20261211T155514557892Z.metadata.json",
+      "source_url": "https://upbhunaksha.gov.in/",
+      "http_status": 200,
+      "file": "data/raw/bhunaksha/portal_home_20261211T155514557892Z.html",
+      "acquisition_status": "downloaded",
+      "bytes": 61851,
+      "sha256": "127fe8e0e83dc3d6a79dca0d1dae5394c38b4bf4f52fc5cb02383119e18a6ac6",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "bhunaksha",
+      "metadata_file": "data/raw/bhunaksha/public_portal_client_20261211T155609603930Z.metadata.json",
+      "source_url": "https://upbhunaksha.gov.in/main-ZO5QKLE3.js",
+      "http_status": 200,
+      "file": "data/raw/bhunaksha/public_portal_client_20261211T155609603930Z.js",
+      "acquisition_status": "downloaded",
+      "bytes": 3231077,
+      "sha256": "a8be9ad12ba317315d3260101eaceb006db1d6de176f62e186b41fce56de5796",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "geodashboard",
+      "metadata_file": "data/raw/geodashboard/sardhana_00732_20261211T154923869875Z.metadata.json",
+      "source_url": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+      "http_status": 200,
+      "file": "data/raw/geodashboard/sardhana_00732_20261211T154923869875Z.html",
+      "acquisition_status": "downloaded",
+      "bytes": 145629,
+      "sha256": "fd47b60d907dc8a333ac5af5193a1828dc5e5cbd19c82fb3637e482fefebe512",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-01_20261211T160037255706Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=77.6662%2C29.0878%2C77.7662%2C29.1878&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-01",
+      "http_status": 200,
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-01_20261211T160037255706Z.png",
+      "acquisition_status": "downloaded",
+      "bytes": 9711,
+      "sha256": "bdb716b02e082feaa67a4e73ed6b45983bf96b6d416980168683469abbcf8ee9",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-15_20261211T155716371311Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=77.6662%2C29.0878%2C77.7662%2C29.1878&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-15",
+      "http_status": 200,
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-15_20261211T155716371311Z.png",
+      "acquisition_status": "downloaded",
+      "bytes": 8692,
+      "sha256": "a9228224c4ee8f736b6a18d6f85d9540bf6df63d7cde551b81a4af647a1ee519",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_CorrectedReflectance_TrueColor",
+      "http_status": 200,
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml",
+      "acquisition_status": "downloaded",
+      "bytes": 951,
+      "sha256": "786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34",
+      "hash_matches": true,
+      "validation": "rejected_content",
+      "note": "Advertised product-metadata URL returned HTML directory listing, not XML metadata."
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_NDVI_8Day&STYLES=&SRS=EPSG%3A4326&BBOX=77.6662%2C29.0878%2C77.7662%2C29.1878&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-15",
+      "http_status": 200,
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.png",
+      "acquisition_status": "downloaded",
+      "bytes": 9901,
+      "sha256": "228a026d355b372cec1becd795428fb5e7460ad167b0ad0aa1b8d086bca25b2f",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_legend_20261211T155716371311Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/legends/MODIS_NDVI_H.png",
+      "http_status": 200,
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_legend_20261211T155716371311Z.png",
+      "acquisition_status": "downloaded",
+      "bytes": 3960,
+      "sha256": "e286f909bb2545e8d1279d2759c81e11bc3bac2b85793f4bc66295797d8685bc",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day",
+      "http_status": 200,
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml",
+      "acquisition_status": "downloaded",
+      "bytes": 951,
+      "sha256": "f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0",
+      "hash_matches": true,
+      "validation": "rejected_content",
+      "note": "Advertised product-metadata URL returned HTML directory listing, not XML metadata."
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/NDVI_colormap_v1_3_20261211T160037255706Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/colormaps/v1.3/MODIS_NDVI.xml",
+      "http_status": 200,
+      "file": "data/raw/gibs/NDVI_colormap_v1_3_20261211T160037255706Z.xml",
+      "acquisition_status": "downloaded",
+      "bytes": 27852,
+      "sha256": "3cf93d3486be812170d41374bc489cc9614c6235e9b36d990e0b648d127eada6",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/wms_capabilities_20261211T155447279001Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
+      "http_status": 200,
+      "file": "data/raw/gibs/wms_capabilities_20261211T155447279001Z.xml",
+      "acquisition_status": "downloaded",
+      "bytes": 2587401,
+      "sha256": "df6c48eefff0bf06a19124d805a4e594081f7f5929995bea11463f00428f5cf3",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "gibs",
+      "metadata_file": "data/raw/gibs/wmts_capabilities_20261211T155954049882Z.metadata.json",
+      "source_url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
+      "http_status": 200,
+      "file": "data/raw/gibs/wmts_capabilities_20261211T155954049882Z.xml",
+      "acquisition_status": "downloaded",
+      "bytes": 5950678,
+      "sha256": "06be9c2c454fcb99ccf07d4e7a90286204e1f22f05ff9273944559c645c93778",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "nasa_power",
+      "metadata_file": "data/raw/nasa_power/mataur_daily_20261001_20261031_20261211T155447279001Z.metadata.json",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON",
+      "http_status": 200,
+      "file": "data/raw/nasa_power/mataur_daily_20261001_20261031_20261211T155447279001Z.json",
+      "acquisition_status": "downloaded",
+      "bytes": 2212,
+      "sha256": "9a3030769c94eeb1ad1a4695338927383506fb6b65e08b71788762b212d02970",
+      "hash_matches": true,
+      "validation": "usable_response"
+    },
+    {
+      "source_group": "osm",
+      "metadata_file": "data/raw/osm/mataur_surroundings_20261211T155447279001Z.metadata.json",
+      "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=77.6762%2C29.0978%2C77.7562%2C29.1778",
+      "http_status": 200,
+      "file": "data/raw/osm/mataur_surroundings_20261211T155447279001Z.osm",
+      "acquisition_status": "downloaded",
+      "bytes": 2796754,
+      "sha256": "633392127a5b8384798abfb89489c4bac14bb2e083e64bff630a3b4cc537baab",
+      "hash_matches": true,
+      "validation": "usable_response"
+    }
+  ],
+  "acquisition_checks": {
+    "bhunaksha_current_holder_entries": 16,
+    "nasa_power": {
+      "valid": true,
+      "dates_match_requested_october": true,
+      "records_per_parameter": {
+        "T2M": 31,
+        "PRECTOTCORR": 31,
+        "ALLSKY_SFC_SW_DWN": 31
+      },
+      "parameter_metadata": {
+        "T2M": {
+          "units": "C",
+          "longname": "Temperature at 2 Meters"
+        },
+        "PRECTOTCORR": {
+          "units": "mm/day",
+          "longname": "Precipitation Corrected"
+        },
+        "ALLSKY_SFC_SW_DWN": {
+          "units": "MJ/m^2/day",
+          "longname": "All Sky Surface Shortwave Downward Irradiance"
+        }
+      },
+      "response_header": {
+        "title": "NASA/POWER Source Native Resolution Daily Data",
+        "api": {
+          "version": "v2.10.5",
+          "name": "POWER Daily API"
+        },
+        "sources": [
+          "MERRA2",
+          "FLASHFLUX"
+        ],
+        "fill_value": -999.0,
+        "time_standard": "LST",
+        "start": "20261001",
+        "end": "20261031"
+      },
+      "returned_geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.716,
+          29.138,
+          224.14
+        ]
+      },
+      "scope": "Assignment village reference coordinate; not a parcel sensor measurement",
+      "nonmissing_records_per_parameter": {
+        "T2M": 31,
+        "PRECTOTCORR": 31,
+        "ALLSKY_SFC_SW_DWN": 31
+      }
+    },
+    "osm": {
+      "valid": true,
+      "counts": {
+        "node": 11678,
+        "way": 447,
+        "relation": 14
+      },
+      "tag_counts": {
+        "highway": 289,
+        "railway": 65,
+        "waterway": 29
+      },
+      "tag_examples": [
+        {
+          "type": "node",
+          "id": "6125521634",
+          "tags": {
+            "internet_access": "no",
+            "name": "Daurala",
+            "name:hi": "दौराला",
+            "network": "IR",
+            "operator": "NR",
+            "public_transport": "station",
+            "railway": "station",
+            "ref": "DRLA",
+            "train": "yes",
+            "wikidata": "Q31292931"
+          }
+        },
+        {
+          "type": "way",
+          "id": "105776126",
+          "tags": {
+            "bridge": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "layer": "1",
+            "motorroad": "no",
+            "oneway": "yes",
+            "ref": "NH334",
+            "ref:old": "NH58",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "105776127",
+          "tags": {
+            "highway": "trunk",
+            "lanes": "2",
+            "motorroad": "no",
+            "oneway": "yes",
+            "ref": "NH334",
+            "ref:old": "NH58",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "105776147",
+          "tags": {
+            "highway": "trunk",
+            "lanes": "2",
+            "motorroad": "no",
+            "oneway": "yes",
+            "ref": "NH334",
+            "ref:old": "NH58",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "105776149",
+          "tags": {
+            "bridge": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "layer": "1",
+            "motorroad": "no",
+            "oneway": "yes",
+            "ref": "NH334",
+            "ref:old": "NH58",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "105776161",
+          "tags": {
+            "highway": "trunk",
+            "lanes": "2",
+            "motorroad": "no",
+            "oneway": "yes",
+            "ref": "NH334",
+            "ref:old": "NH58",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "105776163",
+          "tags": {
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "70",
+            "maxspeed:hgv": "60",
+            "motorroad": "no",
+            "oneway": "yes",
+            "ref": "NH334",
+            "ref:old": "NH58",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "511116623",
+          "tags": {
+            "highway": "trunk",
+            "lanes": "2",
+            "maxspeed": "80",
+            "name": "Meerut Bypass",
+            "oneway": "yes",
+            "ref": "NH334",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1307307560",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1317579098",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1317579099",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "bridge": "yes",
+            "bridge:structure": "beam",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "layer": "1",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1317579100",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1317579101",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "bridge": "yes",
+            "bridge:structure": "beam",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "layer": "1",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1337329009",
+          "tags": {
+            "highway": "secondary",
+            "lanes": "2",
+            "ref": "MDR101W",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1337329010",
+          "tags": {
+            "bridge": "yes",
+            "highway": "secondary",
+            "lanes": "2",
+            "layer": "1",
+            "ref": "MDR101W",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1469763340",
+          "tags": {
+            "building": "yes",
+            "name": "New Sakoti",
+            "operator": "DFCCIL",
+            "public_transport": "station",
+            "railway": "station",
+            "train": "yes"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016072",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016073",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016074",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "bridge": "yes",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "layer": "1",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016075",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016076",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "bridge": "yes",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "layer": "1",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016078",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016079",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "bridge": "yes",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "layer": "1",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016080",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016081",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "bridge": "yes",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "layer": "1",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016091",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "electrified": "contact_line",
+            "embankment": "yes",
+            "frequency": "50",
+            "gauge": "1676",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470016092",
+          "tags": {
+            "alt_name": "Eastern DFC",
+            "bridge": "yes",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1676",
+            "layer": "1",
+            "name": "Eastern Dedicated Freight Corridor",
+            "opening_date": "2023-08",
+            "operator": "DFCCIL",
+            "railway": "rail",
+            "railway:traffic_mode": "freight",
+            "ref": "EDFC",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1470027812",
+          "tags": {
+            "usage": "irrigation",
+            "waterway": "canal"
+          }
+        },
+        {
+          "type": "way",
+          "id": "1589189980",
+          "tags": {
+            "highway": "secondary",
+            "lanes": "2",
+            "ref": "MDR101W",
+            "surface": "paved"
+          }
+        },
+        {
+          "type": "relation",
+          "id": "2890115",
+          "tags": {
+            "name": "National Highway 58 UP",
+            "network": "IN:NH",
+            "ref": "NH58",
+            "route": "road",
+            "type": "route"
+          }
+        }
+      ],
+      "bbox_order": "west,south,east,north",
+      "bbox": "77.6762,29.0978,77.7562,29.1778",
+      "scope": "Village-centred search window, not a cadastral parcel boundary",
+      "attribution": "OpenStreetMap contributors",
+      "license_url": "https://www.openstreetmap.org/copyright"
+    }
+  },
+  "remaining_gaps": [
+    "Exact vector parcel polygon: public map image, plot bounds, and EPSG:32644 reference acquired; vector endpoint returns HTTP 401.",
+    "No exact numeric parcel NDVI, land-cover class, or satellite elevation raster acquired. GIBS browse imagery, legend, and colour-map metadata are available.",
+    "NASA and satellite requests use assignment village-reference coordinates, not a surveyed parcel coordinate."
+  ],
+  "optional_sources": "GIBS selected from the assignment's AppEEARS/GIBS alternatives. AppEEARS login and optional Bhuvan were not needed for the selected browse-imagery path."
+}
