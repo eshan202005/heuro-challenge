@@ -8,13 +8,6 @@
       "source_id": "SRC_00a7335a1f5f"
     },
     {
-      "node_id": "SRC_09d948e674c2",
-      "node_type": "Source",
-      "label": "gibs",
-      "properties_json": "{\"source_id\": \"SRC_09d948e674c2\", \"source_name\": \"gibs\", \"source_url\": \"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day\", \"accessed_at\": \"2026-12-11T15:57:17.632632+00:00\", \"raw_path\": \"data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml\", \"sha256\": \"f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0\", \"status\": \"rejected_content\", \"method\": \"GET\", \"parent_source_id\": null}",
-      "source_id": "SRC_09d948e674c2"
-    },
-    {
       "node_id": "SRC_262f50f075e8",
       "node_type": "Source",
       "label": "gibs",
@@ -50,6 +43,13 @@
       "source_id": "SRC_48beb4550d83"
     },
     {
+      "node_id": "SRC_64a37376a391",
+      "node_type": "Source",
+      "label": "gibs",
+      "properties_json": "{\"source_id\": \"SRC_64a37376a391\", \"source_name\": \"gibs\", \"source_url\": \"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day\", \"accessed_at\": \"2026-12-11T15:57:17.632632+00:00\", \"raw_path\": \"data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.html\", \"sha256\": \"f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0\", \"status\": \"rejected_content\", \"method\": \"GET\", \"parent_source_id\": null}",
+      "source_id": "SRC_64a37376a391"
+    },
+    {
       "node_id": "SRC_6716975e8e8a",
       "node_type": "Source",
       "label": "UP GeoDashboard",
@@ -83,6 +83,13 @@
       "label": "nasa_power",
       "properties_json": "{\"source_id\": \"SRC_8e0108fee1fd\", \"source_name\": \"nasa_power\", \"source_url\": \"https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON\", \"accessed_at\": \"2026-12-11T15:54:48.322958+00:00\", \"raw_path\": \"data/raw/nasa_power/mataur_daily_20261001_20261031_20261211T155447279001Z.json\", \"sha256\": \"9a3030769c94eeb1ad1a4695338927383506fb6b65e08b71788762b212d02970\", \"status\": \"usable_response\", \"method\": \"documented request\", \"parent_source_id\": null}",
       "source_id": "SRC_8e0108fee1fd"
+    },
+    {
+      "node_id": "SRC_8f3f6320b07f",
+      "node_type": "Source",
+      "label": "gibs",
+      "properties_json": "{\"source_id\": \"SRC_8f3f6320b07f\", \"source_name\": \"gibs\", \"source_url\": \"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_CorrectedReflectance_TrueColor\", \"accessed_at\": \"2026-12-11T15:57:17.036577+00:00\", \"raw_path\": \"data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html\", \"sha256\": \"786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34\", \"status\": \"rejected_content\", \"method\": \"GET\", \"parent_source_id\": null}",
+      "source_id": "SRC_8f3f6320b07f"
     },
     {
       "node_id": "SRC_9c77d4c86072",
@@ -146,13 +153,6 @@
       "label": "bhunaksha",
       "properties_json": "{\"source_id\": \"SRC_eec2f04a144d\", \"source_name\": \"bhunaksha\", \"source_url\": \"https://upbhunaksha.gov.in/bhunakshaserver/v1/khasramap/plot?bhucode=13800732118661&id=hw9griQZShOIXm1L0veevw\", \"accessed_at\": \"2026-12-11T15:59:10.352919+00:00\", \"raw_path\": \"data/raw/bhunaksha/parcel_798_geometry_20261211T155909904955Z.error-body\", \"sha256\": \"682c94f27f666719b2798612fa629eceba4f04ddc0c679f8e03fe80febf2bd90\", \"status\": \"authorization_required\", \"method\": \"POST\", \"parent_source_id\": null}",
       "source_id": "SRC_eec2f04a144d"
-    },
-    {
-      "node_id": "SRC_fa086da9daa4",
-      "node_type": "Source",
-      "label": "gibs",
-      "properties_json": "{\"source_id\": \"SRC_fa086da9daa4\", \"source_name\": \"gibs\", \"source_url\": \"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_CorrectedReflectance_TrueColor\", \"accessed_at\": \"2026-12-11T15:57:17.036577+00:00\", \"raw_path\": \"data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml\", \"sha256\": \"786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34\", \"status\": \"rejected_content\", \"method\": \"GET\", \"parent_source_id\": null}",
-      "source_id": "SRC_fa086da9daa4"
     },
     {
       "node_id": "State_09",

@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Executes sql/queries.sql against the selected backend and formats six groups of results into
+# Markdown/JSON, including limitations and source information.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Ask the database the six questions and save generated answers, not hand-typed facts."""
 
 import argparse
@@ -8,6 +14,8 @@ from database import connect, query
 from project import ROOT, PARCEL_ID, dump_json, json_default
 
 
+# Easy explanation: Read the saved SQL questions, execute them, calculate climate summaries, and
+# generate answer JSON/Markdown.
 def main(backend="postgres"):
     sql = (ROOT / "sql/queries.sql").read_text(encoding="utf-8")
     parts = re.split(r"-- QUESTION (\d+B?)\s*\n", sql)

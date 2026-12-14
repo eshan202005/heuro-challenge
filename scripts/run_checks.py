@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Runs the unittest suite for the selected backend, captures detailed output, and writes
+# validation JSON/log.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Run the project checks and keep both readable and machine-readable results."""
 
 import argparse
@@ -8,6 +14,8 @@ import unittest
 from project import ROOT, dump_json
 
 
+# Easy explanation: Run the selected backend test suite and save both the detailed log and a
+# machine-readable pass/fail summary.
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--backend",choices=["postgres","sqlite"],default="postgres")

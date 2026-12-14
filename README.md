@@ -168,12 +168,20 @@ Run `scripts/run_checks.py --backend postgres` after the pipeline. [Saved result
 
 OpenAI Codex assisted with interpreting the brief, source acquisition, code, normalization/model/ontology design, manual share transcription, tests, diagrams, screenshots, and documentation. Human-readable comments and guides explain the implementation. Original sources and transformations are traceable; unavailable values are explicitly unknown.
 
-The local repository and submission archive contain source code, original/cleaned data, setup/schema/dump, ontology/graph, generated answers, screenshots, and documentation. Local secrets, virtual environments, browser caches, and Git internals are excluded from the archive. Publication to a remote GitHub account is a separate action; no remote upload was performed.
+The local repository and submission archive contain source code, original/cleaned data, setup/schema/dump, ontology/graph, generated answers, screenshots, and documentation. Local secrets, virtual environments, browser caches, and Git internals are excluded from the archive. The repository is published publicly at https://github.com/eshan202005/heuro-challenge.
 
 ## Local repository and archive
 
-The completed project is kept in a local Git repository. No remote publication has been performed. The generated archive is `submission/heuro-submission.zip`; its local receipt includes its SHA-256.
+The completed project is kept locally and published at https://github.com/eshan202005/heuro-challenge. The generated archive is `submission/heuro-submission.zip`; its local receipt includes its SHA-256.
 
 To rebuild the archive after intentional changes, run `python scripts/package_submission.py` with the project virtual environment. It excludes local secrets, caches, virtual environments, Git internals, and the optional SQLite snapshot, then reads back every archived file to verify its bytes. `docs/SUBMISSION_MANIFEST.json` lists the included files and hashes, excluding its own hash to avoid circularity.
 
 `.gitattributes` disables automatic newline conversion so raw-source fingerprints survive Git checkout. `.env` is ignored; `.env.example` is a safe template.
+
+## Beginner code explanations
+
+Read [the complete project walkthrough](docs/PROJECT_WALKTHROUGH.md) alongside the comments above every Python function/class. Original evidence stays unchanged; JSON, CSV and images have companion explanations.
+
+## GIBS rejected-response filenames
+
+Two advertised product-metadata requests returned HTML directory listings. Their saved filenames now end in `.html` to match the actual content; original bytes and SHA-256 are unchanged. They remain rejected evidence, not product XML. Use the valid WMS/WMTS catalogues and NDVI colour-map XML for supporting metadata. See [the GIBS file guide](data/raw/gibs/FILE_GUIDE.md).

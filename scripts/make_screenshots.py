@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Uses an isolated headless Edge browser profile to capture the generated local reports as PNG
+# screenshots.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Render the local demonstration reports into actual browser screenshots.
 
 This uses an isolated headless Edge profile. It does not read the user's normal
@@ -10,6 +16,8 @@ import sys
 from project import ROOT, dump_json
 
 
+# Easy explanation: Open the local report pages using an isolated headless browser profile and
+# save screenshots with a manifest.
 def main():
     executable=Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
     if not executable.exists():

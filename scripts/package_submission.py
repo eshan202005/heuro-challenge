@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Selects submission files, excludes local secrets/environments/caches, writes the ZIP and
+# manifest, and verifies archived file bytes.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Create a portable submission archive while excluding local secrets and caches."""
 
 from datetime import datetime, timezone
@@ -9,6 +15,8 @@ from database import environment
 from project import ROOT, dump_json, sha256
 
 
+# Easy explanation: Decide whether a file belongs in the submission; exclude secrets,
+# environments, caches, Git internals and local database snapshots.
 def included(path):
     relative=path.relative_to(ROOT)
     if any(part in {".git",".venv",".browser-cache","__pycache__","submission"} for part in relative.parts):return False
@@ -17,6 +25,8 @@ def included(path):
     return True
 
 
+# Easy explanation: List permitted submission files, create their fingerprint manifest, build
+# the ZIP, and verify every archived member.
 def main():
     manifest=ROOT/"docs/SUBMISSION_MANIFEST.json"
     files=sorted(p for p in ROOT.rglob("*") if p.is_file() and included(p) and p!=manifest)

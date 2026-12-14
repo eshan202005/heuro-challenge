@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Writes/refreshes the completed-project README, learning and demo notes, and data dictionary
+# from the implementation and outputs.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Write the final README and beginner notes from completed project outputs."""
 
 from pathlib import Path
@@ -6,10 +12,14 @@ from project import ROOT, load_json
 from database import SCHEMA
 
 
+# Easy explanation: Write one documentation file, creating its parent folder and keeping a final
+# newline.
 def write(relative, content):
     path=ROOT/relative;path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content.strip()+"\n",encoding="utf-8")
 
 
+# Easy explanation: Use completed project results and table definitions to refresh README,
+# learning notes, demo notes and the field dictionary.
 def main():
     run=load_json(ROOT/"outputs/run_report.json");counts=run["table_counts"];validation=load_json(ROOT/"outputs/validation.json")
     table_rows="\n".join(f"| `{name}` | {count} |" for name,count in counts.items())
@@ -172,7 +182,7 @@ Run `scripts/run_checks.py --backend postgres` after the pipeline. [Saved result
 
 OpenAI Codex assisted with interpreting the brief, source acquisition, code, normalization/model/ontology design, manual share transcription, tests, diagrams, screenshots, and documentation. Human-readable comments and guides explain the implementation. Original sources and transformations are traceable; unavailable values are explicitly unknown.
 
-The local repository and submission archive contain source code, original/cleaned data, setup/schema/dump, ontology/graph, generated answers, screenshots, and documentation. Local secrets, virtual environments, browser caches, and Git internals are excluded from the archive. Publication to a remote GitHub account is a separate action; no remote upload was performed.
+The local repository and submission archive contain source code, original/cleaned data, setup/schema/dump, ontology/graph, generated answers, screenshots, and documentation. Local secrets, virtual environments, browser caches, and Git internals are excluded from the archive. The repository is published publicly at https://github.com/eshan202005/heuro-challenge.
 """)
     write("docs/LEARNING_GUIDE.md","""
 # Learn this project in small steps

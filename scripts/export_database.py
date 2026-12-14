@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Exports the project database as SQL and can verify restoration into a fresh temporary
+# database.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Export the project schema/data and optionally prove it restores into an empty database."""
 
 import argparse
@@ -8,6 +14,8 @@ from project import ROOT, dump_json, sha256
 from database import environment
 
 
+# Easy explanation: Run a command inside this project database container and return its output.
+# Arguments are passed separately to avoid shell quoting problems.
 def docker(*args, input_bytes=None):
     # Argument lists avoid shell quoting problems and never print the password.
     result=subprocess.run(["docker","compose","-p","heuro-task","exec","-T","db",*args],cwd=ROOT,
@@ -15,6 +23,8 @@ def docker(*args, input_bytes=None):
     return result.stdout
 
 
+# Easy explanation: Export the project database as SQL; optionally restore it into a fresh
+# temporary database and verify expected counts.
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify-restore",action="store_true")

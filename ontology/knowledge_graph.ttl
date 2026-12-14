@@ -5684,17 +5684,6 @@ heuro:SRC_00a7335a1f5f a heuro:Source ;
     heuro:source_url "https://upbhunaksha.gov.in/bhunakshaserver/api/plots?gisCode=13800732118661&plotNo=798&type=D" ;
     heuro:status "usable_response" .
 
-heuro:SRC_09d948e674c2 a heuro:Source ;
-    rdfs:label "gibs" ;
-    heuro:accessed_at "2026-12-11T15:57:17.632632+00:00" ;
-    heuro:method "GET" ;
-    heuro:raw_path "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml" ;
-    heuro:sha256 "f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0" ;
-    heuro:source_id "SRC_09d948e674c2" ;
-    heuro:source_name "gibs" ;
-    heuro:source_url "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day" ;
-    heuro:status "rejected_content" .
-
 heuro:SRC_262f50f075e8 a heuro:Source ;
     rdfs:label "gibs" ;
     heuro:accessed_at "2026-12-11T15:57:17.923896+00:00" ;
@@ -5739,6 +5728,28 @@ heuro:SRC_48beb4550d83 a heuro:Source ;
     heuro:source_url "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml" ;
     heuro:status "usable_response" .
 
+heuro:SRC_64a37376a391 a heuro:Source ;
+    rdfs:label "gibs" ;
+    heuro:accessed_at "2026-12-11T15:57:17.632632+00:00" ;
+    heuro:method "GET" ;
+    heuro:raw_path "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.html" ;
+    heuro:sha256 "f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0" ;
+    heuro:source_id "SRC_64a37376a391" ;
+    heuro:source_name "gibs" ;
+    heuro:source_url "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day" ;
+    heuro:status "rejected_content" .
+
+heuro:SRC_8f3f6320b07f a heuro:Source ;
+    rdfs:label "gibs" ;
+    heuro:accessed_at "2026-12-11T15:57:17.036577+00:00" ;
+    heuro:method "GET" ;
+    heuro:raw_path "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html" ;
+    heuro:sha256 "786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34" ;
+    heuro:source_id "SRC_8f3f6320b07f" ;
+    heuro:source_name "gibs" ;
+    heuro:source_url "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_CorrectedReflectance_TrueColor" ;
+    heuro:status "rejected_content" .
+
 heuro:SRC_9c77d4c86072 a heuro:Source ;
     rdfs:label "bhunaksha" ;
     heuro:accessed_at "2026-12-11T15:59:10.411903+00:00" ;
@@ -5782,17 +5793,6 @@ heuro:SRC_eec2f04a144d a heuro:Source ;
     heuro:source_name "bhunaksha" ;
     heuro:source_url "https://upbhunaksha.gov.in/bhunakshaserver/v1/khasramap/plot?bhucode=13800732118661&id=hw9griQZShOIXm1L0veevw" ;
     heuro:status "authorization_required" .
-
-heuro:SRC_fa086da9daa4 a heuro:Source ;
-    rdfs:label "gibs" ;
-    heuro:accessed_at "2026-12-11T15:57:17.036577+00:00" ;
-    heuro:method "GET" ;
-    heuro:raw_path "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml" ;
-    heuro:sha256 "786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34" ;
-    heuro:source_id "SRC_fa086da9daa4" ;
-    heuro:source_name "gibs" ;
-    heuro:source_url "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_CorrectedReflectance_TrueColor" ;
-    heuro:status "rejected_content" .
 
 heuro:SRC_b9bfec010376 a heuro:Source ;
     rdfs:label "UP Bhulekh" ;

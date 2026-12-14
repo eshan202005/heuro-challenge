@@ -229,3 +229,7 @@ Generated JSON remains valid without inserted comments. Existing raw-folder guid
 - `submission/archive_receipt.json`: the ZIP's fingerprint and successful member-verification result.
 
 New `__pycache__/*.pyc` files are automatic Python caches, not extra source programs. The real local password is only in ignored `.env`; the archive contains only `.env.example`.
+
+## Read the commented project
+
+Start with [the complete beginner walkthrough](docs/PROJECT_WALKTHROUGH.md). Every Python file has a plain-language introduction and comments explaining every function/class. [The output guide](outputs/FILE_GUIDE.md) explains generated files. Raw-folder guides explain original data without changing its contents.

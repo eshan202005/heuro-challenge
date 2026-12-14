@@ -1,3 +1,8 @@
+# BEGINNER READING NOTES
+# Uses the shared downloader to save the official village/admin report and receipt.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Save the assignment's official village-verification report without changing it.
 
 Uses only Python's standard library. A separate metadata file records the URL,
@@ -22,6 +27,8 @@ SOURCE_URL = (
 
 
 # This is the script's main set of instructions.
+# Easy explanation: Download the official report, check expected village information, and save
+# the source receipt and collection details.
 def main():
     # Read an optional --project-root address. Normally the script finds the project itself.
     parser = argparse.ArgumentParser(description=__doc__)

@@ -1,3 +1,10 @@
+# BEGINNER READING NOTES
+# Defines ontology classes/relationships explicitly. Reads actual database rows; makes entity
+# nodes, relationship edges, source/context links; stores graph tables and exports
+# JSON/Turtle.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Create a real, source-linked graph from the loaded canonical database."""
 
 import argparse
@@ -24,6 +31,8 @@ RELATIONS = {
 }
 
 
+# Easy explanation: Use our explicit class and relationship definitions to write the ontology
+# Turtle file. This defines meanings rather than actual parcel facts.
 def ontology():
     graph = Graph(); graph.bind("heuro", EX); graph.bind("owl", OWL)
     for name, parent in CLASSES.items():
@@ -40,6 +49,8 @@ def ontology():
     graph.serialize(ROOT / "ontology/ontology.ttl", format="turtle")
 
 
+# Easy explanation: Read actual database records, create graph nodes/edges with sources, store
+# them, and export JSON/Turtle plus ontology definitions.
 def main(backend="postgres"):
     canonical = load_json(ROOT / "data/processed/canonical_data.json")
     nodes, edges = [], []
@@ -47,10 +58,14 @@ def main(backend="postgres"):
         # Read actual loaded records. Explicit columns omit backend-only spatial columns.
         data = {table: query(connection, f"SELECT {','.join(rows[0])} FROM {table} ORDER BY {next(iter(rows[0]))}") for table, rows in canonical.items() if rows and table != "provenance"}
 
+        # Easy explanation: Add one real thing to the graph, with its ID, type, readable label,
+        # properties and evidence source.
         def node(node_id, node_type, label, record):
             nodes.append({"node_id": node_id, "node_type": node_type, "label": label,
                 "properties_json": json.dumps(record, ensure_ascii=False, default=json_default), "source_id": record["source_id"]})
 
+        # Easy explanation: Connect two existing graph things using a named relationship; keep
+        # extra details such as share or distance and its evidence.
         def edge(source, relation, target, evidence, **properties):
             edges.append({"edge_id": f"EDGE_{len(edges)+1:05d}", "source_node": source, "relation": relation,
                 "target_node": target, "properties_json": json.dumps(properties, ensure_ascii=False, default=json_default), "source_id": evidence})

@@ -14,7 +14,9 @@
   "final_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_CorrectedReflectance_TrueColor",
   "response_date": "Fri, 11 Dec 2026 15:57:17 GMT",
   "retrieved_at_utc": "2026-12-11T15:57:17.036577+00:00",
-  "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml",
+  "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html",
   "bytes": 951,
-  "sha256": "786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34"
+  "sha256": "786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34",
+  "original_saved_file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml",
+  "filename_correction": "Changed only the extension from .xml to .html to match the received HTML directory listing. Original response bytes and SHA-256 are unchanged; this remains rejected product metadata."
 }

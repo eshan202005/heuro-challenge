@@ -1,7 +1,12 @@
 # Tested versions: these add mapping, PostgreSQL, graph, and diagram tools.
 # Install with the project's virtual environment, not the system Python.
+# Converts coordinate reference systems.
 pyproj==3.8.0
+# Builds shapes and calculates geometry operations.
 shapely==2.2.0
+# Connects Python to PostgreSQL.
 psycopg[binary]==3.3.10
+# Represents ontology and graph facts as RDF/Turtle.
 rdflib==7.6.0
+# Draws diagrams.
 matplotlib==3.11.2

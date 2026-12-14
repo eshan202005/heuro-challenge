@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Defines the schema, connects to PostgreSQL or explicit SQLite, loads canonical_data.json
+# transactionally, and fills native PostGIS geometry columns.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Create/load the same model in PostGIS or SQLite. Comments explain each step."""
 
 from contextlib import contextmanager
@@ -50,6 +56,8 @@ UPDATE satellite_images SET footprint=ST_SetSRID(ST_GeomFromGeoJSON(coverage_jso
 """
 
 
+# Easy explanation: Read local database settings from ignored .env and permitted environment
+# variables. Keep the password out of reports.
 def environment():
     # The real password stays in ignored .env. It is never copied into reports.
     values = {}
@@ -61,6 +69,8 @@ def environment():
     return values
 
 
+# Easy explanation: Open the selected database, provide its connection to the caller, commit
+# successful work, roll back failures, and close the connection.
 @contextmanager
 def connect(backend="postgres"):
     if backend == "sqlite":
@@ -84,12 +94,16 @@ def connect(backend="postgres"):
         connection.close()
 
 
+# Easy explanation: Run a SQL question with values bound separately, then return result rows as
+# labelled dictionaries.
 def query(connection, sql, params=()):
     # The caller supplies values separately; never build SQL by pasting user data.
     marker = "?" if isinstance(connection, sqlite3.Connection) else "%s"
     return [dict(row) for row in connection.execute(sql.replace("?", marker), params).fetchall()]
 
 
+# Easy explanation: Insert cleaned records into an allowed table using separately bound values
+# rather than pasting data into SQL.
 def insert_rows(connection, table, rows):
     if not rows: return
     if table not in SCHEMA: raise ValueError("Unknown table")
@@ -101,6 +115,7 @@ def insert_rows(connection, table, rows):
         cursor.executemany(sql, values)
 
 
+# Easy explanation: Provide a database cursor for a block of work and close it afterwards.
 @contextmanager
 def _cursor(connection):
     cursor = connection.cursor()
@@ -108,10 +123,14 @@ def _cursor(connection):
     finally: cursor.close()
 
 
+# Easy explanation: Generate readable table-creation SQL for PostgreSQL or SQLite, adding native
+# spatial definitions only for PostgreSQL.
 def schema_sql(backend):
     intro = "-- One table per concept. source_id links each record to its evidence.\n"
     if backend == "postgres":
         intro += "CREATE EXTENSION IF NOT EXISTS postgis;\nCREATE SCHEMA IF NOT EXISTS heuro;\nSET search_path TO heuro,public;\n"
+    # Easy explanation: Break a table definition into readable column lines without splitting
+    # commas inside a constraint.
     def readable_columns(columns):
         # Split only between columns, not commas inside CHECK/UNIQUE expressions.
         parts=[];start=0;depth=0
@@ -125,6 +144,8 @@ def schema_sql(backend):
     return result + ("\n" + SPATIAL_SQL if backend == "postgres" else "\n")
 
 
+# Easy explanation: Read canonical_data.json, create tables, replace this project snapshot
+# transactionally, load geometry and save counts/version evidence.
 def load_database(backend="postgres"):
     tables = load_json(ROOT / "data/processed/canonical_data.json")
     (ROOT / "sql/schema.sql").write_text(schema_sql("postgres"), encoding="utf-8")

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T16:02:55.851100+00:00",
+  "generated_at_utc": "2026-12-14T12:36:23.504150+00:00",
   "original_responses_with_matching_fingerprints": 20,
   "validation_counts": {
     "usable_response": 17,
@@ -145,13 +145,13 @@
       "metadata_file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.metadata.json",
       "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_CorrectedReflectance_TrueColor",
       "http_status": 200,
-      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml",
+      "file": "data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html",
       "acquisition_status": "downloaded",
       "bytes": 951,
       "sha256": "786a2d3d840e54490a5817c62cc2ebba6be5989e28d9544a5a2c4ff1051d9a34",
       "hash_matches": true,
       "validation": "rejected_content",
-      "note": "Advertised product-metadata URL returned HTML directory listing, not XML metadata."
+      "note": "Product-metadata request returned HTML; saved with its actual .html format. Original bytes preserved."
     },
     {
       "source_group": "gibs",
@@ -182,13 +182,13 @@
       "metadata_file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.metadata.json",
       "source_url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/?request=GetMetadata&layer=MODIS_Terra_NDVI_8Day",
       "http_status": 200,
-      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml",
+      "file": "data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.html",
       "acquisition_status": "downloaded",
       "bytes": 951,
       "sha256": "f6d17cad4b6cd195af53b8e857a277f1aa270e996633eaeccd6a1c8c538132a0",
       "hash_matches": true,
       "validation": "rejected_content",
-      "note": "Advertised product-metadata URL returned HTML directory listing, not XML metadata."
+      "note": "Product-metadata request returned HTML; saved with its actual .html format. Original bytes preserved."
     },
     {
       "source_group": "gibs",

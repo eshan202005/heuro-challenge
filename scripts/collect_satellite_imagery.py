@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Requests dated GIBS browse pictures and supporting legends/catalogues/metadata; records
+# request parameters. It does not calculate exact parcel NDVI.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Collect NASA GIBS imagery and supporting product metadata.
 
 The PNGs are rendered satellite browse images, not scientific NDVI arrays.
@@ -18,6 +24,8 @@ from collect_raw_sources import capture, GIBS_BASE
 
 
 # Choose advertised satellite layers, download their pictures and keys, and record the checks.
+# Easy explanation: Request dated satellite browse images and supporting information, preserve
+# responses and receipts, and save a collection report.
 def main():
     # These options let the person running the script choose the project folder and image dates.
     parser = argparse.ArgumentParser(description=__doc__)

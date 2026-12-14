@@ -1,16 +1,24 @@
 # This service is only for this assignment. It listens on this laptop, not the network.
+# Programs Docker starts; this project defines one database service.
 services:
+  # Local name of our PostgreSQL/PostGIS database service.
   db:
+    # Recorded database image and exact digest for repeatable versions.
     image: postgis/postgis:17-3.5@sha256:01a6a70e41e6c4467c8f55f6063555ed72db2d6662cd0d571040d42eadaeb6f6
+    # Read private settings from ignored .env.
     env_file: .env
+    # Connect a laptop-only port to PostgreSQL in the container.
     ports:
       - "127.0.0.1:${POSTGRES_PORT:-5439}:5432"
+    # Keep database data in persistent storage when the container stops.
     volumes:
       - heuro_pgdata:/var/lib/postgresql/data
+    # Check whether PostgreSQL is ready.
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
       interval: 3s
       timeout: 3s
       retries: 20
+# Declare the persistent storage used above.
 volumes:
   heuro_pgdata:

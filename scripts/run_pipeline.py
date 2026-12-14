@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Coordinator: verifies raw fingerprints, normalizes, loads the database, builds graph, and
+# generates answers. Uses saved evidence rather than recollecting online.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """One command: unchanged evidence -> clean tables -> database -> graph -> answers."""
 
 import argparse
@@ -11,6 +17,8 @@ from database import load_database
 from project import ROOT, dump_json, load_json, sha256
 
 
+# Easy explanation: Coordinate the saved-data workflow: verify fingerprints, normalize, load the
+# database, build the graph and query answers.
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--backend", choices=["postgres", "sqlite"], default="postgres")

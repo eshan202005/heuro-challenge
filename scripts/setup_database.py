@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Prepares ignored local database settings with a random password and starts the isolated
+# Docker Compose database. This is setup, not extraction.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Start the isolated project database without putting its password in Git."""
 
 import secrets
@@ -7,6 +13,8 @@ from database import connect
 from project import ROOT
 
 
+# Easy explanation: Prepare local private database settings and start the isolated project
+# Docker database, waiting for readiness.
 def main():
     env_path = ROOT / ".env"
     if not env_path.exists():

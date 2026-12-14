@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Requests readable plot details, map report, bounds, and coordinate-system information.
+# Decodes the Base64 map picture and preserves the exact-vector authorization rejection.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Retry public BhuNaksha data services using the actual selected plot number.
 
 Endpoint names and request formats were read from the public portal client
@@ -18,6 +24,8 @@ from collect_raw_sources import capture
 
 
 # Ask for extra boundary information and the map's coordinate reference after we have a plot ID.
+# Easy explanation: Request exact vector geometry and coordinate-system evidence; preserve an
+# authorization rejection instead of inventing a shape.
 def collect_geometry_details(root, run, lookup):
     # Official service address used by BhuNaksha's published public client.
     base = "https://upbhunaksha.gov.in/bhunakshaserver"
@@ -52,6 +60,8 @@ def collect_geometry_details(root, run, lookup):
 
 
 # The map report packages an image as Base64 text. Convert that package back into an ordinary image file.
+# Easy explanation: Decode the source imageBase64 text into a viewable PNG and save its receipt.
+# Decoding does not read text or extract a boundary.
 def decode_map_preview(root, response_file, response):
     # Look for the text field containing the map picture.
     encoded = response.get("imageBase64")
@@ -87,6 +97,8 @@ def decode_map_preview(root, response_file, response):
 
 
 # Collect the selected parcel's public lookup, text details, and map image, then check extra map information.
+# Easy explanation: Request plot information and map evidence for the selected parcel, save
+# results, decode the map preview and record geometry limits.
 def main():
     # Find this project's folder from the script's own location.
     root = Path(__file__).resolve().parents[1]

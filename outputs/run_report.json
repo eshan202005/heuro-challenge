@@ -1,10 +1,10 @@
 {
   "status": "passed",
   "backend": "postgres",
-  "finished_at_utc": "2026-12-11T18:29:10.912780+00:00",
-  "elapsed_seconds": 1.306,
+  "finished_at_utc": "2026-12-14T12:37:45.848424+00:00",
+  "elapsed_seconds": 2.419,
   "verified_raw_responses": 20,
-  "canonical_sha256": "62a1fcb24ab8ccd7196d9b50bead4815277eedcc1634bf6e811fee3c8a15c2fb",
+  "canonical_sha256": "760e461b5a86969193bb601fa4b8d3c0aadb9cd4480da4b6fd2b4e766d838b54",
   "table_counts": {
     "sources": 22,
     "states": 1,

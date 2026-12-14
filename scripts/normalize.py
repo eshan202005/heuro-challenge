@@ -1,3 +1,10 @@
+# BEGINNER READING NOTES
+# Parses saved text/HTML, JSON and OSM XML; combines the disclosed manual share CSV;
+# standardizes units/IDs/names; builds separate tables and field provenance; writes
+# CSV/JSON/GeoJSON.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Read unchanged evidence and create clean, separate entity tables.
 
 Run with the project virtual environment: python scripts/normalize.py
@@ -19,6 +26,8 @@ from shapely import transform
 from project import ROOT, PARCEL_ID, clean_text, clean_identifier, canonical_road_ref, dump_json, load_json, latest_capture, sha256, source_id
 
 
+# Easy explanation: Convert the recorded land area into hectares and square metres. Refuse an
+# unknown unit or an undocumented bigha conversion.
 def area_values(value, unit, bigha_m2=None):
     # A bigha conversion needs an explicitly documented local factor. Never guess.
     amount = Decimal(clean_identifier(value))
@@ -36,6 +45,8 @@ def area_values(value, unit, bigha_m2=None):
     return float(square_metres / 10000), float(square_metres)
 
 
+# Easy explanation: Return a missing value for the source missing-data marker; otherwise keep
+# the number and convert solar energy when requested.
 def climate_value(value, fill, solar=False):
     # Missing is not zero. The source's solar unit is MJ/m2/day, so divide by 3.6.
     if value is None or value == fill:
@@ -43,18 +54,25 @@ def climate_value(value, fill, solar=False):
     return float(Decimal(str(value)) / Decimal("3.6")) if solar else float(value)
 
 
+# Easy explanation: Read the saved HTML report one table cell at a time, collecting complete
+# rows for village verification.
 class ReportRows(HTMLParser):
     """Read complete cells of the saved official village report."""
+    # Easy explanation: Start with an empty list of report rows and no active row or cell.
     def __init__(self):
         super().__init__(); self.rows = []; self.row = None; self.cell = None
 
+    # Easy explanation: When a table row or cell begins, start collecting its contents.
     def handle_starttag(self, tag, attrs):
         if tag == "tr": self.row = []
         if tag in {"td", "th"} and self.row is not None: self.cell = []
 
+    # Easy explanation: Add readable webpage text to the cell currently being collected.
     def handle_data(self, text):
         if self.cell is not None: self.cell.append(text)
 
+    # Easy explanation: When a cell ends, clean and save it; when a row ends, save the complete
+    # row.
     def handle_endtag(self, tag):
         if tag in {"td", "th"} and self.cell is not None:
             self.row.append(clean_text("".join(self.cell))); self.cell = None
@@ -62,6 +80,8 @@ class ReportRows(HTMLParser):
             self.rows.append(self.row); self.row = None
 
 
+# Easy explanation: Read only the current-holder section before historical orders; extract
+# numbered names, guardians and residence text.
 def parse_holders(text):
     # Read only CURRENT holders, before historical orders. A former name is not a
     # second current owner. We preserve the listed name, including source annotations.
@@ -71,6 +91,8 @@ def parse_holders(text):
             for n, name, guardian, residence in re.findall(pattern, section)]
 
 
+# Easy explanation: Read saved evidence, extract and standardize records, track field
+# provenance, then write CSV, canonical JSON and GeoJSON.
 def main():
     # Each table is a list of labelled records. CSVs and the database use the same model.
     tables = {name: [] for name in ["sources", "states", "districts", "tehsils", "villages", "locations", "parcels", "owners", "ownership", "infrastructure", "climate_observations", "satellite_images", "provenance"]}
@@ -99,8 +121,11 @@ def main():
             "raw_path": relative, "sha256": sha256(ROOT / relative), "status": "provided_document" if parent is None else "checked_transcription",
             "method": "Provided PDF" if parent is None else "Manual transcription, checked by share/area totals and PDF row order", "parent_source_id": parent})
 
+    # Easy explanation: Find the internal source ID for this saved evidence file.
     def sid(path): return source_lookup[path.relative_to(ROOT).as_posix()]
 
+    # Easy explanation: Add one cleaned table row and make a provenance receipt for each of its
+    # fields, including its original value, rule and source.
     def record(table, key, row, evidence, originals=None, rules=None, locator="", status="source_recorded", field_sources=None):
         # A provenance row is the receipt for ONE cleaned field. Source URL/time
         # are available through its source_id link; original values are never discarded.

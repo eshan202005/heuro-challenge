@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Uses generated results to draw diagrams and make local HTML demonstration pages. These are
+# reports rather than a deployed app.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Make diagrams and local demonstration pages from database-generated results.
 
 These are submission reports, not a deployed website. No data is hand-entered
@@ -15,6 +21,8 @@ from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 from project import ROOT, load_json
 
 
+# Easy explanation: Draw a labelled rectangle and remember its size so relationship arrows can
+# meet its visible edge.
 def diagram_box(ax, xy, text, color="#e8f1fa", width=17, height=5):
     x, y = xy
     ax.add_patch(FancyBboxPatch((x-width/2,y-height/2),width,height,boxstyle="round,pad=0.2",edgecolor="#8094a8",facecolor=color,linewidth=0.8,zorder=3))
@@ -23,9 +31,12 @@ def diagram_box(ax, xy, text, color="#e8f1fa", width=17, height=5):
     ax._heuro_boxes[xy]=(width+0.4,height+0.4)
 
 
+# Easy explanation: Draw a relationship arrow between diagram boxes, optionally adding a
+# readable relationship label.
 def arrow(ax, a, b, text=None, color="#8094a8"):
     # End arrows at the visible box edges, rather than hiding arrowheads inside boxes.
     dx,dy=b[0]-a[0],b[1]-a[1]
+    # Easy explanation: Calculate the point where an arrow meets the edge of a diagram box.
     def border(point,direction):
         width,height=ax._heuro_boxes.get(point,(0,0))
         ratios=[width/(2*abs(dx)) if dx else float('inf'),height/(2*abs(dy)) if dy else float('inf')]
@@ -39,6 +50,8 @@ def arrow(ax, a, b, text=None, color="#8094a8"):
         ax.text(x,y,text,fontsize=7,ha="center",va="center",bbox={"facecolor":"white","edgecolor":"none","pad":1},zorder=2)
 
 
+# Easy explanation: Draw the ontology types and a selected actual graph view from generated
+# answer records; save PNG and SVG pictures.
 def draw_diagrams(report):
     fig,ax=plt.subplots(figsize=(14,7));ax.set_xlim(0,100);ax.set_ylim(0,55);ax.axis("off")
     points={"Parcel":(45,28),"Owner":(10,40),"Village":(65,45),"Tehsil":(85,45),"District":(85,35),"State":(85,25),
@@ -83,12 +96,16 @@ def draw_diagrams(report):
 CSS="""body{font-family:'Nirmala UI','Segoe UI',sans-serif;color:#183149;background:#f5f7fa;margin:0;padding:32px}main{max-width:1160px;margin:auto;background:white;padding:30px;border-radius:12px}h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:22px 0 9px}p{line-height:1.45;margin:8px 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #dce4eb}th{background:#edf3f8}.note{background:#fff4d8;padding:12px;border-left:4px solid #cf9a32}.stats{display:flex;gap:16px;margin:20px 0}.stats>div{background:#edf6f1;padding:14px;flex:1}.big{font-size:26px;font-weight:600}code{font-family:Consolas,monospace}img{max-width:100%}.muted{color:#567}footer{margin-top:20px;font-size:12px;color:#567}a{color:#145e99}*{box-sizing:border-box}"""
 
 
+# Easy explanation: Wrap generated report contents in a local HTML page and save it; this does
+# not publish a website.
 def page(name,title,body):
     # These files can be opened locally; they do not call external services.
     content=f"<!doctype html><html lang='en'><meta charset='utf-8'><title>{escape(title)}</title><style>{CSS}</style><main><h1>{escape(title)}</h1>{body}<footer>Generated from the actual pipeline/database outputs. See README and field-level provenance for sources and limits.</footer></main></html>"
     (ROOT/"outputs"/name).write_text(content,encoding="utf-8")
 
 
+# Easy explanation: Read actual generated answers/run reports, draw diagrams, and build three
+# local demonstration pages.
 def main():
     report=load_json(ROOT/"outputs/answers.json");run=load_json(ROOT/"outputs/run_report.json");database=load_json(ROOT/f"outputs/database_{report['backend']}.json")
     draw_diagrams(report)

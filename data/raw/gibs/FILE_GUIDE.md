@@ -101,11 +101,11 @@ Labels explained:
 | `sha256` | A fingerprint used to check whether the file bytes changed; it does not prove the source is true. |
 
 
-## MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml
+## MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html
 
 We requested a product description, but the website returned an HTML directory listing. Kept as rejected-content evidence; it is not usable XML product metadata.
 
-[Open this file](MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml)
+[Open this file](MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html)
 
 ## MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.metadata.json
 
@@ -200,11 +200,11 @@ Labels explained:
 | `sha256` | A fingerprint used to check whether the file bytes changed; it does not prove the source is true. |
 
 
-## MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml
+## MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.html
 
 We requested a product description, but the website returned an HTML directory listing. Kept as rejected-content evidence; it is not usable XML product metadata.
 
-[Open this file](MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml)
+[Open this file](MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.html)
 
 ## NDVI_colormap_v1_3_20261211T160037255706Z.metadata.json
 
@@ -307,3 +307,7 @@ NASA's tile-image menu: layer names, dates, tile resolutions, and links to legen
 [Open this file](wmts_capabilities_20261211T155954049882Z.xml)
 
 Useful labels: `Layer` is an image choice, `Identifier`/`Name` is its request name, `Time` is its date choice, `Format` is the file type, and `TileMatrixSet` describes a map-tile grid.
+
+## Why two product-metadata files are HTML
+
+The service returned HTML directory listings instead of product XML. We corrected their extensions to `.html` without changing the response bytes. Their receipts preserve the original saved paths and hashes. They remain rejected content. The valid catalogue files are `wms_capabilities_20261211T155447279001Z.xml`, `wmts_capabilities_20261211T155954049882Z.xml`, and `NDVI_colormap_v1_3_20261211T160037255706Z.xml`. Large catalogues may require downloading via GitHub Raw instead of inline preview.

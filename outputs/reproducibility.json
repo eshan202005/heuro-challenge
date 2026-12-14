@@ -1,10 +1,11 @@
 {
   "passed": true,
+  "checked_at_utc": "2026-12-14T12:37:48.062532+00:00",
   "postgis_repeated_run_identical": true,
   "canonical_and_graph_snapshots": [
     {
-      "canonical_sha256": "62a1fcb24ab8ccd7196d9b50bead4815277eedcc1634bf6e811fee3c8a15c2fb",
-      "graph_json_sha256": "7a88f41687b5de14229d04f9e82215ecb3d89d8dc63095382e25eb38c7803264",
+      "canonical_sha256": "760e461b5a86969193bb601fa4b8d3c0aadb9cd4480da4b6fd2b4e766d838b54",
+      "graph_json_sha256": "22859641b459a901f038f23dd72d9d5c0e3b079126d181bfe10c77560b182de0",
       "counts": {
         "sources": 22,
         "states": 1,
@@ -27,8 +28,8 @@
       }
     },
     {
-      "canonical_sha256": "62a1fcb24ab8ccd7196d9b50bead4815277eedcc1634bf6e811fee3c8a15c2fb",
-      "graph_json_sha256": "7a88f41687b5de14229d04f9e82215ecb3d89d8dc63095382e25eb38c7803264",
+      "canonical_sha256": "760e461b5a86969193bb601fa4b8d3c0aadb9cd4480da4b6fd2b4e766d838b54",
+      "graph_json_sha256": "22859641b459a901f038f23dd72d9d5c0e3b079126d181bfe10c77560b182de0",
       "counts": {
         "sources": 22,
         "states": 1,
@@ -53,5 +54,7 @@
   ],
   "sqlite_and_postgis_substantive_answers_equal": true,
   "sqlite_and_postgis_climate_summary_equal": true,
-  "source_files_modified": false
+  "source_files_modified": false,
+  "raw_response_bytes_modified": false,
+  "filename_correction": "Two rejected HTML product-metadata replies renamed from .xml to .html; receipt history preserves their original filenames."
 }

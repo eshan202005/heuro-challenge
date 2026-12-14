@@ -1,8 +1,6 @@
 # Raw-data inventory
 
-> Easy explanation: This is our file checklist. Each row links to a saved website response. Usable, authorization-required, and wrong-content replies are separated. A matching fingerprint checks file integrity, not whether every source claim is true. See [the file guide](../FILE_GUIDE.md) for JSON report fields.
-
-Generated: 2026-12-11T16:02:55.851100+00:00
+Generated: 2026-12-14T12:36:23.504150+00:00
 
 Original response files with matching SHA-256 fingerprints: 20.
 
@@ -21,10 +19,10 @@ HTTP success alone does not establish useful data: rejected content and authoriz
 | geodashboard | [sardhana_00732_20261211T154923869875Z.html](../data/raw/geodashboard/sardhana_00732_20261211T154923869875Z.html) | 145629 | usable_response |
 | gibs | [MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-01_20261211T160037255706Z.png](../data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-01_20261211T160037255706Z.png) | 9711 | usable_response |
 | gibs | [MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-15_20261211T155716371311Z.png](../data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_2026-10-15_20261211T155716371311Z.png) | 8692 | usable_response |
-| gibs | [MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml](../data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.xml) | 951 | rejected_content |
+| gibs | [MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html](../data/raw/gibs/MODIS_Terra_CorrectedReflectance_TrueColor_product_metadata_20261211T155716371311Z.html) | 951 | rejected_content |
 | gibs | [MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.png](../data/raw/gibs/MODIS_Terra_NDVI_8Day_2026-10-15_20261211T155716371311Z.png) | 9901 | usable_response |
 | gibs | [MODIS_Terra_NDVI_8Day_legend_20261211T155716371311Z.png](../data/raw/gibs/MODIS_Terra_NDVI_8Day_legend_20261211T155716371311Z.png) | 3960 | usable_response |
-| gibs | [MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml](../data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.xml) | 951 | rejected_content |
+| gibs | [MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.html](../data/raw/gibs/MODIS_Terra_NDVI_8Day_product_metadata_20261211T155716371311Z.html) | 951 | rejected_content |
 | gibs | [NDVI_colormap_v1_3_20261211T160037255706Z.xml](../data/raw/gibs/NDVI_colormap_v1_3_20261211T160037255706Z.xml) | 27852 | usable_response |
 | gibs | [wms_capabilities_20261211T155447279001Z.xml](../data/raw/gibs/wms_capabilities_20261211T155447279001Z.xml) | 2587401 | usable_response |
 | gibs | [wmts_capabilities_20261211T155954049882Z.xml](../data/raw/gibs/wmts_capabilities_20261211T155954049882Z.xml) | 5950678 | usable_response |

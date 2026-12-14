@@ -1,4 +1,4 @@
-SQLITE RUN
+$ run_pipeline.py --backend sqlite
 [1/5] 20 original source responses verified
 {
   "tables": {
@@ -32,9 +32,31 @@ Graph from sqlite: 412 nodes, 810 edges, 11230 RDF triples
 [4/5] Ontology and actual database graph exported
 Generated six database answers: 16 holders, 31 climate days, 810 graph edges
 [5/5] All six question outputs generated from queries
-Finished successfully in 0.836 seconds. See outputs/answers.md.
+Finished successfully in 1.512 seconds. See outputs/answers.md.
 
-POSTGRES RUN
+$ run_checks.py --backend sqlite
+test_all_original_source_fingerprints_match (test_pipeline.LoadedEvidence.test_all_original_source_fingerprints_match) ... ok
+test_database_and_graph_have_expected_links (test_pipeline.LoadedEvidence.test_database_and_graph_have_expected_links) ... ok
+test_every_canonical_field_has_provenance (test_pipeline.LoadedEvidence.test_every_canonical_field_has_provenance) ... ok
+test_postgis_independently_recomputes_projected_distances (test_pipeline.LoadedEvidence.test_postgis_independently_recomputes_projected_distances) ... skipped 'Native PostGIS check only'
+test_reference_images_cover_the_estimated_point (test_pipeline.LoadedEvidence.test_reference_images_cover_the_estimated_point) ... ok
+test_shares_total_one_and_parcel_area (test_pipeline.LoadedEvidence.test_shares_total_one_and_parcel_area) ... ok
+test_turtle_graph_parses_and_has_current_ownership (test_pipeline.LoadedEvidence.test_turtle_graph_parses_and_has_current_ownership) ... ok
+test_unknown_polygon_and_ndvi_are_not_fabricated (test_pipeline.LoadedEvidence.test_unknown_polygon_and_ndvi_are_not_fabricated) ... ok
+test_hectares_and_square_metres_agree (test_pipeline.NormalizationRules.test_hectares_and_square_metres_agree) ... ok
+test_highway_reference_formatting (test_pipeline.NormalizationRules.test_highway_reference_formatting) ... ok
+test_historical_orders_are_not_current_holders (test_pipeline.NormalizationRules.test_historical_orders_are_not_current_holders) ... ok
+test_identifiers_keep_zeros_subdivisions_and_hindi_digits (test_pipeline.NormalizationRules.test_identifiers_keep_zeros_subdivisions_and_hindi_digits) ... ok
+test_missing_and_real_zero_stay_different (test_pipeline.NormalizationRules.test_missing_and_real_zero_stay_different) ... ok
+test_undocumented_bigha_is_not_guessed (test_pipeline.NormalizationRules.test_undocumented_bigha_is_not_guessed) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.703s
+
+OK (skipped=1)
+
+
+$ run_pipeline.py --backend postgres
 [1/5] 20 original source responses verified
 {
   "tables": {
@@ -68,40 +90,50 @@ Graph from postgres: 412 nodes, 810 edges, 11230 RDF triples
 [4/5] Ontology and actual database graph exported
 Generated six database answers: 16 holders, 31 climate days, 810 graph edges
 [5/5] All six question outputs generated from queries
-Finished successfully in 1.447 seconds. See outputs/answers.md.
+Finished successfully in 2.419 seconds. See outputs/answers.md.
 
-POSTGRES RUN
-[1/5] 20 original source responses verified
+$ run_checks.py --backend postgres
+test_all_original_source_fingerprints_match (test_pipeline.LoadedEvidence.test_all_original_source_fingerprints_match) ... ok
+test_database_and_graph_have_expected_links (test_pipeline.LoadedEvidence.test_database_and_graph_have_expected_links) ... ok
+test_every_canonical_field_has_provenance (test_pipeline.LoadedEvidence.test_every_canonical_field_has_provenance) ... ok
+test_postgis_independently_recomputes_projected_distances (test_pipeline.LoadedEvidence.test_postgis_independently_recomputes_projected_distances) ... ok
+test_reference_images_cover_the_estimated_point (test_pipeline.LoadedEvidence.test_reference_images_cover_the_estimated_point) ... ok
+test_shares_total_one_and_parcel_area (test_pipeline.LoadedEvidence.test_shares_total_one_and_parcel_area) ... ok
+test_turtle_graph_parses_and_has_current_ownership (test_pipeline.LoadedEvidence.test_turtle_graph_parses_and_has_current_ownership) ... ok
+test_unknown_polygon_and_ndvi_are_not_fabricated (test_pipeline.LoadedEvidence.test_unknown_polygon_and_ndvi_are_not_fabricated) ... ok
+test_hectares_and_square_metres_agree (test_pipeline.NormalizationRules.test_hectares_and_square_metres_agree) ... ok
+test_highway_reference_formatting (test_pipeline.NormalizationRules.test_highway_reference_formatting) ... ok
+test_historical_orders_are_not_current_holders (test_pipeline.NormalizationRules.test_historical_orders_are_not_current_holders) ... ok
+test_identifiers_keep_zeros_subdivisions_and_hindi_digits (test_pipeline.NormalizationRules.test_identifiers_keep_zeros_subdivisions_and_hindi_digits) ... ok
+test_missing_and_real_zero_stay_different (test_pipeline.NormalizationRules.test_missing_and_real_zero_stay_different) ... ok
+test_undocumented_bigha_is_not_guessed (test_pipeline.NormalizationRules.test_undocumented_bigha_is_not_guessed) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.062s
+
+OK
+
+
+$ render_submission.py
+Generated ontology diagrams, graph overview, and three local demo pages.
+
+$ make_screenshots.py
+Saved screenshot: 01_pipeline.png
+Saved screenshot: 02_land_queries.png
+Saved screenshot: 03_map_climate_graph_queries.png
+
+$ export_database.py --verify-restore
 {
-  "tables": {
-    "sources": 22,
-    "states": 1,
-    "districts": 1,
-    "tehsils": 1,
-    "villages": 1,
-    "locations": 2,
-    "parcels": 1,
+  "file": "outputs/heuro_postgis_dump.sql",
+  "sha256": "2adac58df69885dbeef1a578959d75c0e68f417fb141a9b39f9008b2a583de21",
+  "bytes": 2192105,
+  "contains_local_password": false,
+  "restore_verified": true,
+  "restored_counts": {
     "owners": 16,
-    "ownership": 16,
-    "infrastructure": 340,
-    "climate_observations": 31,
-    "satellite_images": 3,
+    "climate": 31,
+    "nodes": 412,
+    "edges": 810,
     "provenance": 5008
-  },
-  "parcel_id": "P_118661_798",
-  "estimated_reference_point": {
-    "longitude": 77.7112264353837,
-    "latitude": 29.139573302005495,
-    "basis": "official plot envelope midpoint; not surveyed centroid"
-  },
-  "exact_polygon": null,
-  "raw_files_modified": false
+  }
 }
-[2/5] Clean canonical tables and field provenance written
-Loaded postgres: {'sources': 22, 'states': 1, 'districts': 1, 'tehsils': 1, 'villages': 1, 'locations': 2, 'parcels': 1, 'owners': 16, 'ownership': 16, 'infrastructure': 340, 'climate_observations': 31, 'satellite_images': 3, 'provenance': 5008}
-[3/5] Loaded postgres with constraints and no duplicate records
-Graph from postgres: 412 nodes, 810 edges, 11230 RDF triples
-[4/5] Ontology and actual database graph exported
-Generated six database answers: 16 holders, 31 climate days, 810 graph edges
-[5/5] All six question outputs generated from queries
-Finished successfully in 1.306 seconds. See outputs/answers.md.

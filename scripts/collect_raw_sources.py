@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Sends read-only HTTP requests for NASA POWER, OSM, and the GIBS catalogue. Its reusable
+# capture() saves original bytes and a separate receipt, including failure responses.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Collect original NASA POWER, OpenStreetMap, and NASA GIBS responses.
 
 Run from the project root with: python scripts/collect_raw_sources.py
@@ -32,12 +38,16 @@ GIBS_BASE = "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi"
 
 
 # A small reusable helper: give us the current time using the common UTC time standard.
+# Easy explanation: Return the current UTC timestamp so collection receipts use a common time
+# standard.
 def utc_now():
     return datetime.now(timezone.utc).isoformat()
 
 
 # Main reusable downloader. Other scripts call this function instead of copying its code.
 # Inputs describe the website request and where to save it. Outputs are a receipt and the received bytes.
+# Easy explanation: Send the described web request, save original reply bytes without cleaning
+# them, and write a separate receipt; preserve error replies too.
 def capture(root, run_id, source, name, extension, url, context=None,
             method="GET", request_body=None, request_content_type=None):
     """Save response bytes plus a separate project-created acquisition receipt."""
@@ -107,6 +117,8 @@ def capture(root, run_id, source, name, extension, url, context=None,
 
 
 # Check whether NASA returned the requested parameters and all requested October dates.
+# Easy explanation: Check the NASA reply has the requested parameters and October dates instead
+# of accepting any successful HTTP reply.
 def validate_power(metadata, body):
     if metadata["status"] != "downloaded":
         return {"valid": False, "reason": metadata.get("error")}
@@ -133,6 +145,8 @@ def validate_power(metadata, body):
 
 
 # Read the OpenStreetMap reply and summarize its contents without modifying it.
+# Easy explanation: Check that the saved OSM response is map XML with expected object types and
+# report its contents.
 def validate_osm(metadata, body):
     if metadata["status"] != "downloaded":
         return {"valid": False, "reason": metadata.get("error")}
@@ -164,6 +178,8 @@ def validate_osm(metadata, body):
 
 
 # Coordinate this script's downloads and save a report of the results.
+# Easy explanation: Read command options, collect the requested NASA/OSM/GIBS responses,
+# validate them and save a collection-run report.
 def main():
     # Read optional choices typed in the terminal. Defaults collect NASA POWER, OSM, and GIBS.
     parser = argparse.ArgumentParser(description=__doc__)

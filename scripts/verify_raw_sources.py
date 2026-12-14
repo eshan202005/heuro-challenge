@@ -1,3 +1,9 @@
+# BEGINNER READING NOTES
+# Reads saved originals and receipts, checks fingerprints and expected content, and writes the
+# raw inventory. No new download is needed.
+# A def names reusable instructions; for repeats; if chooses; return gives a result back.
+# Follow this file as: input -> operation -> output. Lines starting with # do not run.
+
 """Check original-file fingerprints and inventory usable and rejected captures.
 
 This validates acquisition, not final answers. It does not normalize raw data.
@@ -16,11 +22,15 @@ from collect_raw_sources import validate_osm, validate_power
 
 
 # Read a JSON file as labelled Python data. utf-8-sig also accepts a harmless opening text marker.
+# Easy explanation: Read a JSON file and turn its labelled contents into Python data; UTF-8
+# keeps Hindi readable.
 def load_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
 # Check existing downloads and write an inventory. This script does not contact the websites.
+# Easy explanation: Check saved response fingerprints and content, distinguish usable evidence
+# from errors, and write the raw inventory.
 def main():
     # Find the project and its raw-data folder.
     root = Path(__file__).resolve().parents[1]
@@ -64,6 +74,11 @@ def main():
             entry.update(validation="authorization_required", note="Original rejection preserved; no authorization bypass attempted.")
         elif metadata.get("status") == "failed":
             entry.update(validation="request_failed", note=metadata.get("error"))
+        # A corrected .html filename does not make a failed XML-metadata reply usable.
+        # Keep these original directory listings rejected after the extension repair.
+        elif (entry["source_group"] == "gibs" and path.suffix == ".html"
+              and "product_metadata_" in path.name):
+            entry.update(validation="rejected_content", note="Product-metadata request returned HTML; saved with its actual .html format. Original bytes preserved.")
         # Check that a claimed PNG has the expected opening bytes.
         elif path.suffix == ".png":
             if not body.startswith(b"\x89PNG\r\n\x1a\n"):
